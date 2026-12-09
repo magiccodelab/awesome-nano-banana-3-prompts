@@ -1,0 +1,78 @@
+{
+  "id": "004",
+  "slug": "mechanical-watch-exploded-blueprint",
+  "title": "Swiss Tourbillon Watch Exploded-View Engineering Blueprint",
+  "title_zh": "瑞士陀飞轮机械腕表轴向爆炸工程蓝图",
+  "summary": "Renders a diagonal axial exploded-view CAD assembly of a mechanical tourbillon watch on a dark drafting grid with copper-dot leader lines and accurate technical callouts.",
+  "summary_zh": "在深炭灰工程制图网格上呈现瑞士陀飞轮机械表的斜向轴对称爆炸拆解图，精确绘制蓝宝石表镜、摆轮框架、红宝石轴承与自动陀及引线标注。",
+  "category": "infographics",
+  "model": "nano-banana-3",
+  "api_model_id": "gemini-nano-banana-3",
+  "aspect_ratio": "16:9",
+  "output_format": "webp",
+  "transparent": false,
+  "need_reference_images": false,
+  "difficulty": "expert",
+  "capabilities": [
+    "exploded-view-cad",
+    "axial-alignment",
+    "leader-line-callouts",
+    "metallic-rendering"
+  ],
+  "tags": [
+    "exploded-view",
+    "technical-blueprint",
+    "watchmaking",
+    "cad-render",
+    "infographic",
+    "nano-banana-3"
+  ],
+  "tags_zh": [
+    "爆炸拆解图",
+    "工程蓝图",
+    "机械表",
+    "CAD渲染",
+    "工业设计"
+  ],
+  "variables": [
+    {
+      "name": "CALIBRE_NAME",
+      "default_value": "CALIBRE NB-03",
+      "description": "Top-left technical model code header.",
+      "description_zh": "左上角工程图标题中的机芯型号代号。"
+    },
+    {
+      "name": "TECHNICAL_SPECS",
+      "default_value": "MECHANICAL TOURBILLON · 28,800 VPH · 72H RESERVE",
+      "description": "Technical specification subtitle beneath the header.",
+      "description_zh": "主标题下方的机芯振频与动力储存参数副标题。"
+    },
+    {
+      "name": "BACKGROUND_HEX",
+      "default_value": "#11161D",
+      "description": "Matte blueprint background hex color.",
+      "description_zh": "深色工程蓝图背景色 Hex 值。"
+    }
+  ],
+  "prompt": "Ultra-detailed luxury horology exploded-view technical infographic poster of a Swiss mechanical tourbillon wristwatch, 16:9 widescreen. Deep matte charcoal blueprint studio background (#11161D) with subtle faint drafting grid lines. Center diagonally aligned photorealistic 3D exploded assembly floating in precise axial order from top-left to bottom-right: domed sapphire crystal, brushed titanium bezel, skeletonized rose-gold dial, blued steel hands, tourbillon escapement cage, brass gear train, ruby jewel bearings, mainspring barrel, automatic rotor, and exhibition sapphire caseback. Fine crisp white leader lines with small copper dots point to clean uppercase sans-serif callout labels: \"SAPPHIRE CRYSTAL\", \"TITANIUM BEZEL\", \"TOURBILLON CAGE\", \"RUBY BEARINGS\", \"MAINSPRING BARREL\", \"AUTOMATIC ROTOR\". Top-left minimal technical header: \"CALIBRE NB-03\" with subtitle \"MECHANICAL TOURBILLON · 28,800 VPH · 72H RESERVE\". Precision industrial CAD render meets luxury watch magazine editorial, razor-sharp metallic textures, zero gibberish text.",
+  "prompt_template": "Ultra-detailed luxury horology exploded-view technical infographic poster of a Swiss mechanical tourbillon wristwatch, 16:9 widescreen. Deep matte charcoal blueprint studio background ({{BACKGROUND_HEX}}) with subtle faint drafting grid lines. Center diagonally aligned photorealistic 3D exploded assembly floating in precise axial order from top-left to bottom-right: domed sapphire crystal, brushed titanium bezel, skeletonized rose-gold dial, blued steel hands, tourbillon escapement cage, brass gear train, ruby jewel bearings, mainspring barrel, automatic rotor, and exhibition sapphire caseback. Fine crisp white leader lines with small copper dots point to clean uppercase sans-serif callout labels: \"SAPPHIRE CRYSTAL\", \"TITANIUM BEZEL\", \"TOURBILLON CAGE\", \"RUBY BEARINGS\", \"MAINSPRING BARREL\", \"AUTOMATIC ROTOR\". Top-left minimal technical header: \"{{CALIBRE_NAME}}\" with subtitle \"{{TECHNICAL_SPECS}}\". Precision industrial CAD render meets luxury watch magazine editorial, razor-sharp metallic textures, zero gibberish text.",
+  "prompt_zh": "超精细奢华制表瑞士陀飞轮机械腕表爆炸拆解工程信息图海报，16:9 横屏。深哑光炭灰蓝图背景（#11161D）配极细制图网格线。画面沿左上至右下对角轴线精准悬浮拆解各精密部件：拱形蓝宝石表镜、拉丝钛金属表圈、镂空玫瑰金表盘、烤蓝钢指针、陀飞轮擒纵框架、黄铜齿轮系、红宝石轴承、发条盒、自动上链摆陀与背透蓝宝石底盖。带铜色圆点的细白指引线精准指向干净的大写无衬线标注框：\"SAPPHIRE CRYSTAL\"、\"TITANIUM BEZEL\"、\"TOURBILLON CAGE\"、\"RUBY BEARINGS\"、\"MAINSPRING BARREL\"、\"AUTOMATIC ROTOR\"。左上角极简技术图头印有 \"CALIBRE NB-03\" 与副标题 \"MECHANICAL TOURBILLON · 28,800 VPH · 72H RESERVE\"，兼具工业 CAD 精度与高级腕表杂志质感。",
+  "notes": "Specifying an exact sequential component list from top-left to bottom-right forces strict axial alignment and keeps every leader line pointing cleanly to its physical part.",
+  "notes_zh": "按从左上到右下的物理装配顺序逐一列出零件，能让 Nano Banana 3 保持严谨的同轴爆炸透视，所有铜点引线精准落在对应机械零件上。",
+  "showcase": {
+    "path": "assets/showcase/mechanical-watch-exploded-blueprint.webp",
+    "alt": "16:9 exploded-view CAD blueprint of a Swiss mechanical tourbillon watch CALIBRE NB-03 with labeled sapphire crystal, bezel, cage, ruby bearings, mainspring barrel, and rotor",
+    "alt_zh": "Nano Banana 3 实测生成的 16:9 瑞士陀飞轮机械表轴向爆炸工程蓝图",
+    "original_resolution": "2720x1530",
+    "optimized_resolution": "1600x900",
+    "file_size_kb": 78.3,
+    "format": "webp",
+    "has_alpha": false
+  },
+  "verified_at": "2026-12-09",
+  "verified_on": "Google Gemini Web (Nano Banana 3)",
+  "author": {
+    "name": "magiccodelab",
+    "url": "https://github.com/magiccodelab"
+  }
+}

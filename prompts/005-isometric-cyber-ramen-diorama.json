@@ -1,0 +1,78 @@
+{
+  "id": "005",
+  "slug": "isometric-cyber-ramen-diorama",
+  "title": "45° Isometric Cutaway Miniature Tokyo Ramen Shop Diorama",
+  "title_zh": "45° 等距剖面微缩东京深夜拉面馆景观模型",
+  "summary": "Constructs a museum-grade 45-degree isometric architectural cutaway miniature of a Tokyo alleyway ramen shop with glowing interior lamps, steam, signage, and cobblestone exterior.",
+  "summary_zh": "45 度等距俯视视角打造东京小巷深夜拉面店微缩剖面建筑模型，完整呈现暖光红灯笼、蒸汽铜锅、L 型桧木吧台与雨后石板路自行车细节。",
+  "category": "3d-isometric",
+  "model": "nano-banana-3",
+  "api_model_id": "gemini-nano-banana-3",
+  "aspect_ratio": "1:1",
+  "output_format": "webp",
+  "transparent": false,
+  "need_reference_images": false,
+  "difficulty": "advanced",
+  "capabilities": [
+    "isometric-cutaway",
+    "architectural-miniature",
+    "cjk-signage",
+    "warm-practical-lighting"
+  ],
+  "tags": [
+    "3d-isometric",
+    "miniature-diorama",
+    "ramen-shop",
+    "tokyo-alley",
+    "cutaway-model",
+    "nano-banana-3"
+  ],
+  "tags_zh": [
+    "3D等距模型",
+    "微缩景观",
+    "东京拉面馆",
+    "建筑剖面",
+    "移轴摄影"
+  ],
+  "variables": [
+    {
+      "name": "SHOP_THEME",
+      "default_value": "late-night Tokyo alleyway ramen shop",
+      "description": "Architectural theme of the isometric cutaway diorama.",
+      "description_zh": "等距剖面微缩建筑的店铺或房间主题。"
+    },
+    {
+      "name": "LANTERN_TEXT",
+      "default_value": "拉麺",
+      "description": "Short kanji or word printed on the glowing entrance lantern.",
+      "description_zh": "门口发光纸灯笼上印制的短词或汉字。"
+    },
+    {
+      "name": "BACKGROUND_TONE",
+      "default_value": "soft neutral slate-gray studio background",
+      "description": "Clean studio backdrop color behind the floating square diorama base.",
+      "description_zh": "悬浮微缩底座背后的纯净影棚背景色调。"
+    }
+  ],
+  "prompt": "A charming ultra-detailed 3D isometric cutaway miniature diorama of a late-night Tokyo alleyway ramen shop on a clean square floating base, 45-degree isometric camera angle against a soft neutral slate-gray studio background. Exterior details: weathered cedar wood facade, glowing warm red paper lantern with crisp kanji \"拉麺\", navy blue noren fabric curtain, miniature vending machine, rain-dampened cobblestone corner with a tiny red bicycle and potted fern. Cutaway interior reveals a cozy L-shaped warm cypress wooden counter with five tiny stools, steaming copper broth pot behind the counter, miniature bowls of tonkotsu ramen with sliced chashu and soft-boiled egg, neatly stacked ceramic bowls, tiny spice jars, and warm tungsten pendant lamps casting cozy golden reflections. Tactile handcrafted architectural model aesthetic, subtle tilt-shift depth, studio softbox key light plus glowing practical interior lanterns, museum-grade miniature detail.",
+  "prompt_template": "A charming ultra-detailed 3D isometric cutaway miniature diorama of a {{SHOP_THEME}} on a clean square floating base, 45-degree isometric camera angle against a {{BACKGROUND_TONE}}. Exterior details: weathered cedar wood facade, glowing warm red paper lantern with crisp kanji \"{{LANTERN_TEXT}}\", navy blue noren fabric curtain, miniature vending machine, rain-dampened cobblestone corner with a tiny red bicycle and potted fern. Cutaway interior reveals a cozy L-shaped warm cypress wooden counter with five tiny stools, steaming copper broth pot behind the counter, miniature bowls of tonkotsu ramen with sliced chashu and soft-boiled egg, neatly stacked ceramic bowls, tiny spice jars, and warm tungsten pendant lamps casting cozy golden reflections. Tactile handcrafted architectural model aesthetic, subtle tilt-shift depth, studio softbox key light plus glowing practical interior lanterns, museum-grade miniature detail.",
+  "prompt_zh": "精致超细节 3D 等距剖面微缩东京深夜巷弄拉面店模型，置于干净方形悬浮底座上，45 度等距俯视机位配柔和中性板岩灰影棚背景。外观细节包含做旧雪松木门面、写有工整“拉麺”字样的暖红发光纸灯笼、藏青色布艺暖帘、迷你自动贩卖机与雨后湿润石板路转角的小红自行车和蕨类盆栽。剖面室内展现温暖的 L 型桧木吧台与五张高脚木凳、吧台后冒着热气的铜制高汤锅、带叉烧与溏心蛋的迷你豚骨拉面、整齐叠放的陶瓷碗碟与调料罐，暖色钨丝吊灯投出温馨金色反光，整体呈博物馆级手工建筑模型移轴微缩质感。",
+  "notes": "Separating exterior facade details from cutaway interior furnishings helps the model render believable architectural depth and keeps the lantern kanji sharp.",
+  "notes_zh": "将“外立面街角元素”和“剖面内部陈设”分段描述，能显著提升建筑空间纵深感，红灯笼上的“拉麺”笔画也清晰不糊。",
+  "showcase": {
+    "path": "assets/showcase/isometric-cyber-ramen-diorama.webp",
+    "alt": "45-degree 3D isometric cutaway miniature diorama of a late-night Tokyo ramen shop with glowing red lantern, copper broth pot, counter stools, and red bicycle",
+    "alt_zh": "Nano Banana 3 实测生成的 45 度等距剖面东京深夜拉面店 3D 微缩景观模型",
+    "original_resolution": "2048x2048",
+    "optimized_resolution": "1600x1600",
+    "file_size_kb": 128.0,
+    "format": "webp",
+    "has_alpha": false
+  },
+  "verified_at": "2026-12-09",
+  "verified_on": "Google Gemini Web (Nano Banana 3)",
+  "author": {
+    "name": "magiccodelab",
+    "url": "https://github.com/magiccodelab"
+  }
+}

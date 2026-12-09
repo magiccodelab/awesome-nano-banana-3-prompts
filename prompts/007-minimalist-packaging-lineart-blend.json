@@ -1,0 +1,78 @@
+{
+  "id": "007",
+  "slug": "minimalist-packaging-lineart-blend",
+  "title": "Minimalist Food Packaging Blending Photorealism & Printed Line Art",
+  "title_zh": "写实美食摄影与牛皮纸袋线描插画无缝融合创意包装",
+  "summary": "Seamlessly aligns a photorealistic flaky butter croissant emerging from a kraft bakery sleeve with minimalist black contour line art printed directly on the paper surface.",
+  "summary_zh": "4:3 极简俯拍创意包装概念图：纸袋外露部分是酥脆掉渣的真实摄影可颂，袋内遮挡部分无缝衔接印在牛皮纸上的极简黑线轮廓插画。",
+  "category": "product-photography",
+  "model": "nano-banana-3",
+  "api_model_id": "gemini-nano-banana-3",
+  "aspect_ratio": "4:3",
+  "output_format": "webp",
+  "transparent": false,
+  "need_reference_images": false,
+  "difficulty": "advanced",
+  "capabilities": [
+    "photorealism-lineart-blend",
+    "edge-alignment",
+    "packaging-concept",
+    "studio-flatlay"
+  ],
+  "tags": [
+    "packaging-design",
+    "minimalist-photography",
+    "croissant",
+    "line-art",
+    "brand-concept",
+    "nano-banana-3"
+  ],
+  "tags_zh": [
+    "创意包装",
+    "极简摄影",
+    "线描插画",
+    "烘焙品牌",
+    "品牌视觉"
+  ],
+  "variables": [
+    {
+      "name": "FOOD_SUBJECT",
+      "default_value": "freshly baked golden-brown flaky butter croissant",
+      "description": "Real food item emerging halfway out of the paper sleeve.",
+      "description_zh": "从纸袋口露出一半的真实食物主体描述。"
+    },
+    {
+      "name": "BRAND_MARK",
+      "default_value": "ATELIER FARINE · PARIS",
+      "description": "Minimal brand signature printed on the corner of the paper sleeve.",
+      "description_zh": "印在纸袋角落的极简品牌标识文字。"
+    },
+    {
+      "name": "SURFACE_HEX",
+      "default_value": "#F7F5F0",
+      "description": "Matte studio flat-lay background hex color.",
+      "description_zh": "极简俯拍背景桌面色值。"
+    }
+  ],
+  "prompt": "Minimalist editorial studio flat-lay photograph on a pure matte off-white surface (#F7F5F0), 4:3 horizontal composition. A freshly baked golden-brown flaky butter croissant emerging halfway out of a sleek unbleached ivory kraft bakery paper sleeve. The exposed half of the croissant outside the paper bag is 100% hyper-realistic food photography with crisp laminated pastry layers and tiny crumbs; the concealed half inside the bag continues seamlessly as a clean minimalist black ink contour line-art illustration printed directly onto the paper sleeve, aligning perfectly edge-to-edge with the real croissant silhouette. Small refined black sans-serif typography printed in the lower-right corner of the paper bag reads \"ATELIER FARINE · PARIS\". The illustration stays strictly printed on the paper texture with subtle paper grain and soft directional morning window shadow, zero floating ink, witty modern luxury packaging design.",
+  "prompt_template": "Minimalist editorial studio flat-lay photograph on a pure matte off-white surface ({{SURFACE_HEX}}), 4:3 horizontal composition. A {{FOOD_SUBJECT}} emerging halfway out of a sleek unbleached ivory kraft bakery paper sleeve. The exposed half outside the paper bag is 100% hyper-realistic food photography with authentic texture; the concealed half inside the bag continues seamlessly as a clean minimalist black ink contour line-art illustration printed directly onto the paper sleeve, aligning perfectly edge-to-edge with the real object silhouette. Small refined black sans-serif typography printed in the lower-right corner of the paper bag reads \"{{BRAND_MARK}}\". The illustration stays strictly printed on the paper texture with subtle paper grain and soft directional morning window shadow, zero floating ink, witty modern luxury packaging design.",
+  "prompt_zh": "极简杂志风影棚正俯拍静物摄影，纯哑光米白背景台面（#F7F5F0），4:3 横构图。一只刚出炉的金黄酥脆分层牛角可颂从象牙白未漂白牛皮纸烘焙袋中露出一半。纸袋外部露出的半只可颂呈现 100% 超写实美食摄影质感与酥皮碎屑；纸袋遮住的另一半则在牛皮纸袋表面以极简黑色墨线轮廓插画形式精准延续，与真实可颂轮廓边缘丝滑对齐。纸袋右下角印有克制精致的黑色无衬线小字 \"ATELIER FARINE · PARIS\"。线描严格印在纸袋纸纹上而不悬浮，搭配柔和清晨窗光阴影，展现高级幽默的现代品牌包装设计。",
+  "notes": "Adding 'stays strictly printed on the paper texture, zero floating ink' ensures the line-art conforms to the kraft bag's creases and perspective rather than looking pasted over the photo.",
+  "notes_zh": "加入“严格印在纸袋材质表面、墨线不悬浮”的物理约束，能确保黑色线稿随纸袋褶皱与透视自然贴合，与真实可颂严丝合缝。",
+  "showcase": {
+    "path": "assets/showcase/minimalist-packaging-lineart-blend.webp",
+    "alt": "4:3 studio flat-lay of a real flaky croissant emerging from an ATELIER FARINE PARIS kraft sleeve with seamlessly aligned printed line-art continuation",
+    "alt_zh": "Nano Banana 3 实测生成的写实可颂与牛皮纸袋线描插画无缝融合创意包装图",
+    "original_resolution": "2336x1752",
+    "optimized_resolution": "1600x1200",
+    "file_size_kb": 59.0,
+    "format": "webp",
+    "has_alpha": false
+  },
+  "verified_at": "2026-12-09",
+  "verified_on": "Google Gemini Web (Nano Banana 3)",
+  "author": {
+    "name": "magiccodelab",
+    "url": "https://github.com/magiccodelab"
+  }
+}

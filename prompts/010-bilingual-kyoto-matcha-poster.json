@@ -1,0 +1,78 @@
+{
+  "id": "010",
+  "slug": "bilingual-kyoto-matcha-poster",
+  "title": "Bilingual CJK & English Kyoto Uji Matcha Exhibition Poster",
+  "title_zh": "中英双语京都宇治手作抹茶展览美术馆海报",
+  "summary": "Balances bold English serif headlines with vertical Song/Mincho CJK typography, a vermilion seal stamp, and Washi paper texture around overhead ceramic tea bowl photography.",
+  "summary_zh": "温润和纸纹理背景上融合英文衬线主标题、竖排宋体中文“宇治抹茶 · 秋季初摘”、朱红篆印“茶道”与黑乐茶碗静物摄影，中英文笔画工整零错字。",
+  "category": "typography-editorial",
+  "model": "nano-banana-3",
+  "api_model_id": "gemini-nano-banana-3",
+  "aspect_ratio": "3:4",
+  "output_format": "webp",
+  "transparent": false,
+  "need_reference_images": false,
+  "difficulty": "advanced",
+  "capabilities": [
+    "bilingual-cjk-typography",
+    "vertical-text-layout",
+    "washi-paper-texture",
+    "cultural-still-life"
+  ],
+  "tags": [
+    "bilingual-poster",
+    "cjk-typography",
+    "matcha",
+    "exhibition-poster",
+    "editorial-design",
+    "nano-banana-3"
+  ],
+  "tags_zh": [
+    "双语海报",
+    "中文排版",
+    "抹茶",
+    "展览海报",
+    "平面设计"
+  ],
+  "variables": [
+    {
+      "name": "ENGLISH_TITLE",
+      "default_value": "UJI MATCHA",
+      "description": "Bold dark-forest serif English exhibition headline.",
+      "description_zh": "左上角深森绿英文衬线主标题。"
+    },
+    {
+      "name": "CJK_VERTICAL_TITLE",
+      "default_value": "宇治抹茶 · 秋季初摘",
+      "description": "Vertical Chinese/Kanji title rendered in Song/Mincho serif.",
+      "description_zh": "右侧竖排宋/明朝体中文主标题。"
+    },
+    {
+      "name": "SEAL_TEXT",
+      "default_value": "茶道",
+      "description": "Two-character text inside the traditional vermilion seal stamp.",
+      "description_zh": "红色传统方形印章内的两个汉字。"
+    }
+  ],
+  "prompt": "Refined contemporary bilingual exhibition poster celebrating Japanese Uji matcha craftsmanship, 3:4 vertical, warm textured Washi handmade paper background (#F5F1E8) with subtle thin olive-green editorial border lines. Center-lower focal photograph: overhead 30-degree studio still life of a handcrafted matte black Raku ceramic chawan tea bowl filled with vibrant velvety jade-green whisked matcha foam, resting beside a natural bamboo chasen whisk and a tiny mound of luminous ceremonial matcha powder on dark slate. Upper editorial typography grid with crisp alignment combining bold dark-forest serif English title \"UJI MATCHA\" and elegant vertical Chinese/Kanji characters \"宇治抹茶 · 秋季初摘\" in refined Song/Mincho serif, paired with a small vermilion-red traditional square seal stamp reading \"茶道\". Bottom clean horizontal footer strip with crisp small typography: \"AUTUMN HARVEST 2026  |  KYOTO CRAFT EXHIBITION  |  京都宇治手作茶展\". High-craft gallery print aesthetic, razor-sharp English and CJK character strokes, zero artifacts.",
+  "prompt_template": "Refined contemporary bilingual exhibition poster celebrating Japanese Uji matcha craftsmanship, 3:4 vertical, warm textured Washi handmade paper background (#F5F1E8) with subtle thin olive-green editorial border lines. Center-lower focal photograph: overhead 30-degree studio still life of a handcrafted matte black Raku ceramic chawan tea bowl filled with vibrant velvety jade-green whisked matcha foam, resting beside a natural bamboo chasen whisk and a tiny mound of luminous ceremonial matcha powder on dark slate. Upper editorial typography grid with crisp alignment combining bold dark-forest serif English title \"{{ENGLISH_TITLE}}\" and elegant vertical Chinese/Kanji characters \"{{CJK_VERTICAL_TITLE}}\" in refined Song/Mincho serif, paired with a small vermilion-red traditional square seal stamp reading \"{{SEAL_TEXT}}\". Bottom clean horizontal footer strip with crisp small typography: \"AUTUMN HARVEST 2026  |  KYOTO CRAFT EXHIBITION  |  京都宇治手作茶展\". High-craft gallery print aesthetic, razor-sharp English and CJK character strokes, zero artifacts.",
+  "prompt_zh": "当代东方手作工艺双语展览海报，3:4 竖版，温润肌理和纸底纹（#F5F1E8）配纤细橄榄绿杂志线框。中下部核心静物摄影：30 度俯拍深黑石板上的手工哑光黑乐茶碗，碗内盛满细腻翠绿的抹茶绵密茶沫，旁置天然竹制茶筅与一小撮仪式级抹茶粉。上部编辑排版网格巧妙结合深森绿粗衬线英文标题 \"UJI MATCHA\" 与优雅竖排宋/明朝体中文 \"宇治抹茶 · 秋季初摘\"，并配一枚精致朱红方形传统印章 \"茶道\"。底部横栏清晰印有双语页脚 \"AUTUMN HARVEST 2026  |  KYOTO CRAFT EXHIBITION  |  京都宇治手作茶展\"，画廊印刷级质感，中英字符笔画锐利无误。",
+  "notes": "Separating English horizontal title, vertical CJK title, and footer strip into distinct layout zones yields clean CJK stroke fidelity without character collisions.",
+  "notes_zh": "把横向英文主标题、右侧竖排汉字、红色印章和底部双语页脚分区域定位，Nano Banana 3 在同一画面中实现了中英混排零错字与和纸边缘细线对齐。",
+  "showcase": {
+    "path": "assets/showcase/bilingual-kyoto-matcha-poster.webp",
+    "alt": "3:4 bilingual exhibition poster UJI MATCHA 宇治抹茶 · 秋季初摘 featuring black Raku chawan tea bowl, bamboo whisk, red seal stamp, and Washi paper texture",
+    "alt_zh": "Nano Banana 3 实测生成的中英双语京都宇治抹茶展览海报",
+    "original_resolution": "1752x2336",
+    "optimized_resolution": "1200x1600",
+    "file_size_kb": 90.5,
+    "format": "webp",
+    "has_alpha": false
+  },
+  "verified_at": "2026-12-09",
+  "verified_on": "Google Gemini Web (Nano Banana 3)",
+  "author": {
+    "name": "magiccodelab",
+    "url": "https://github.com/magiccodelab"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "002",
+  "slug": "transparent-frosted-glass-3d-icons",
+  "title": "2x2 Spatial Frosted Glass 3D SaaS UI Icons (True Alpha PNG)",
+  "title_zh": "2x2 空间磨砂玻璃 3D SaaS 图标套件（真透明 PNG）",
+  "summary": "Creates a 2x2 set of four Apple VisionOS-inspired 3D frosted glassmorphism SaaS UI icons floating on a genuine alpha-transparent background ready for direct UI compositing.",
+  "summary_zh": "生成 4 枚具有空间磨砂玻璃折射质感的 3D SaaS UI 图标（云同步、盾牌锁、闪电、AI 星芒），原生真透明通道可直接拖入设计稿合成。",
+  "category": "transparent-assets",
+  "model": "nano-banana-3",
+  "api_model_id": "gemini-nano-banana-3",
+  "aspect_ratio": "1:1",
+  "output_format": "png",
+  "transparent": true,
+  "need_reference_images": false,
+  "difficulty": "advanced",
+  "capabilities": [
+    "native-alpha-png",
+    "glassmorphism-material",
+    "ui-icon-pack",
+    "compositing-ready"
+  ],
+  "tags": [
+    "transparent-png",
+    "glassmorphism",
+    "3d-icons",
+    "saas-ui",
+    "spatial-design",
+    "nano-banana-3"
+  ],
+  "tags_zh": [
+    "透明PNG",
+    "磨砂玻璃",
+    "3D图标",
+    "SaaS界面",
+    "空间设计"
+  ],
+  "variables": [
+    {
+      "name": "ICON_TOP_LEFT",
+      "default_value": "translucent cobalt blue cloud sync icon with glowing cyan core",
+      "description": "Icon placed in the top-left quadrant.",
+      "description_zh": "左上角象限图标主体描述。"
+    },
+    {
+      "name": "ICON_TOP_RIGHT",
+      "default_value": "frosted emerald shield lock icon with silver metallic ring",
+      "description": "Icon placed in the top-right quadrant.",
+      "description_zh": "右上角象限图标主体描述。"
+    },
+    {
+      "name": "ICON_BOTTOM_LEFT",
+      "default_value": "amber-orange lightning bolt icon inside a rounded glass squircle",
+      "description": "Icon placed in the bottom-left quadrant.",
+      "description_zh": "左下角象限图标主体描述。"
+    },
+    {
+      "name": "ICON_BOTTOM_RIGHT",
+      "default_value": "violet four-point sparkle magic star icon with soft luminous core",
+      "description": "Icon placed in the bottom-right quadrant.",
+      "description_zh": "右下角象限图标主体描述。"
+    }
+  ],
+  "prompt": "A clean 2x2 grid set of four 3D frosted glass UI app icons floating with even spacing, isolated on a completely transparent background with alpha transparency, no solid background, no checkerboard. Top-left: translucent cobalt blue cloud sync icon with cyan core. Top-right: frosted emerald shield lock icon with silver metallic ring. Bottom-left: amber-orange lightning bolt icon inside a rounded glass squircle. Bottom-right: violet four-point sparkle magic star icon with soft luminous core. Spatial glassmorphism material, smooth specular highlights, clean crisp edges for UI compositing.",
+  "prompt_template": "A clean 2x2 grid set of four 3D frosted glass UI app icons floating with even spacing, isolated on a completely transparent background with alpha transparency, no solid background, no checkerboard. Top-left: {{ICON_TOP_LEFT}}. Top-right: {{ICON_TOP_RIGHT}}. Bottom-left: {{ICON_BOTTOM_LEFT}}. Bottom-right: {{ICON_BOTTOM_RIGHT}}. Spatial glassmorphism material, smooth specular highlights, clean crisp edges for UI compositing.",
+  "prompt_zh": "干净整齐的 2x2 网格四枚 3D 磨砂玻璃 UI 应用图标套装，间距均匀悬浮于完全透明的 Alpha 背景之上，无纯色背景、无棋盘格底纹。左上角：带发光青色内核的半透明钴蓝云同步图标；右上角：带拉丝银金属环的磨砂翡翠绿盾牌安全锁图标；左下角：包裹在圆角超椭圆玻璃块中的琥珀橙闪电加速图标；右下角：带柔和发光核心的紫罗兰四角星芒 AI 魔法图标。空间玻璃拟态材质，高光折射通透，边缘干净利落，可直接用于界面合成。",
+  "notes": "Avoid over-stacking negative phrasing or brand names in transparent prompts; concise 'isolated on a completely transparent background with alpha transparency, no solid background, no checkerboard' consistently yields clean srgba PNGs (mean alpha 0.19 at 2048x2048).",
+  "notes_zh": "编写透明玻璃图标提示词时应避免堆砌过多否定词或具体品牌名；保持简洁明确的透底约束，实测在 2048x2048 分辨率下原生返回约 81% 透明区域的干净 srgba 通道。",
+  "showcase": {
+    "path": "assets/showcase/transparent-frosted-glass-3d-icons.png",
+    "alt": "2x2 set of four transparent PNG 3D frosted glass UI icons: cloud sync, shield lock, lightning squircle, and violet AI sparkle",
+    "alt_zh": "Nano Banana 3 实测生成的 2x2 空间磨砂玻璃 3D 图标透明 PNG 效果图",
+    "original_resolution": "2048x2048",
+    "optimized_resolution": "1400x1400",
+    "file_size_kb": 1442.0,
+    "format": "png",
+    "has_alpha": true
+  },
+  "verified_at": "2026-12-09",
+  "verified_on": "Google Gemini Web (Nano Banana 3)",
+  "author": {
+    "name": "magiccodelab",
+    "url": "https://github.com/magiccodelab"
+  }
+}

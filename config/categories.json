@@ -1,0 +1,50 @@
+[
+  {
+    "id": "transparent-assets",
+    "name": "Transparent PNG & Assets",
+    "name_zh": "透明底素材与贴纸图标",
+    "icon": "🧩",
+    "description": "True alpha-channel transparent PNG stickers, glassmorphism UI icons, and compositing-ready cutouts generated natively without checkerboard artifacts.",
+    "description_zh": "原生真 Alpha 透明通道 PNG 贴纸、磨砂玻璃 UI 图标与免抠合成素材，告别伪棋盘格。"
+  },
+  {
+    "id": "infographics",
+    "name": "Infographics & Technical Blueprints",
+    "name_zh": "信息图表与工程拆解",
+    "icon": "📐",
+    "description": "High-density Bento grids, exploded-view engineering diagrams, and callout-labeled visual explainers with crisp typography.",
+    "description_zh": "高信息密度 Bento 网格、工业级爆炸拆解图谱与精准引线标注科普图。"
+  },
+  {
+    "id": "3d-isometric",
+    "name": "3D Isometric & Dioramas",
+    "name_zh": "3D 等距微缩场景",
+    "icon": "🏙️",
+    "description": "45-degree isometric architectural cutaways and miniature tactile dioramas with rich interior storytelling.",
+    "description_zh": "45 度等距视角建筑剖面与高细节手工微缩景观模型。"
+  },
+  {
+    "id": "product-photography",
+    "name": "Product Photography & Packaging",
+    "name_zh": "商业产品摄影与创意包装",
+    "icon": "📦",
+    "description": "Medium-format commercial still life, authentic glass caustics, and clever packaging concepts combining photography with printed line art.",
+    "description_zh": "中画幅棚拍商业静物、真实玻璃焦散光影与摄影插画融合创意包装。"
+  },
+  {
+    "id": "ui-design",
+    "name": "UI Mockups & Design Systems",
+    "name_zh": "界面样机与设计系统",
+    "icon": "🖥️",
+    "description": "Dark-mode SaaS dashboards, observability consoles, and high-legibility product UI showcase frames.",
+    "description_zh": "现代暗色 SaaS 数据看板、可观测性控制台与高可读性产品界面演示样机。"
+  },
+  {
+    "id": "typography-editorial",
+    "name": "Typography & Editorial Posters",
+    "name_zh": "字体排版与杂志海报",
+    "icon": "📰",
+    "description": "Swiss modernist magazine covers and bilingual CJK + English exhibition posters with razor-sharp ink hierarchy.",
+    "description_zh": "瑞士现代主义建筑杂志封面与中英双语高审美展览海报。"
+  }
+]

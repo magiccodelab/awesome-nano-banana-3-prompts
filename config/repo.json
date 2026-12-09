@@ -1,0 +1,51 @@
+{
+  "owner": "magiccodelab",
+  "repo": "awesome-nano-banana-3-prompts",
+  "branch": "main",
+  "title": "Awesome Nano Banana 3 Prompts",
+  "title_zh": "Google Nano Banana 3 精选提示词与实测效果图库",
+  "tagline": "Curated, verified prompt gallery for Google Nano Banana 3 (gemini-nano-banana-3) with real generated previews, parameterized templates, and machine-readable JSON/llms.txt feeds.",
+  "tagline_zh": "经过实机出图验收的 Google Nano Banana 3（gemini-nano-banana-3）高价值提示词开源库：原生透明 PNG、Bento 信息图、3D 剖面、商业静物、UI 样机与结构化 JSON/llms.txt 接口。",
+  "model": {
+    "name": "Google Nano Banana 3",
+    "apiId": "gemini-nano-banana-3",
+    "releaseDate": "2026-12-08",
+    "capabilities": [
+      "Native true-alpha transparent PNG output (srgba)",
+      "Object-level local editing & multi-turn consistency",
+      "High-density multilingual & CJK text rendering",
+      "Multi-layer image extraction (3–6 layers) & editable SVG layering via Google Flow / API",
+      "14 aspect ratios and up to 4K/8K upscaling on paid tiers"
+    ],
+    "capabilities_zh": [
+      "原生真 Alpha 透明通道 PNG 直出（srgba）",
+      "对象级局部修改与多轮编辑高度抗漂移",
+      "高密度中英双语与精密数字排版零错字渲染",
+      "支持 3–6 层图层拆解与活文字分层 SVG（Google Flow / 付费 API）",
+      "支持多画幅比例及高分辨率输出"
+    ]
+  },
+  "officialLinks": [
+    {
+      "label": "Google Gemini App",
+      "label_zh": "Google Gemini 网页端",
+      "url": "https://gemini.google.com/app"
+    },
+    {
+      "label": "Google Flow",
+      "label_zh": "Google Flow（图层拆解 / SVG）",
+      "url": "https://flow.google.com"
+    },
+    {
+      "label": "Google AI Studio",
+      "label_zh": "Google AI Studio 开发者平台",
+      "url": "https://aistudio.google.com"
+    },
+    {
+      "label": "Official Launch Blog",
+      "label_zh": "Google 官方发布博客",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    }
+  ],
+  "featuredLinks": []
+}

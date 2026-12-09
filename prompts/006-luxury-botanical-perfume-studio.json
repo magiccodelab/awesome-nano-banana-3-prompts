@@ -1,0 +1,78 @@
+{
+  "id": "006",
+  "slug": "luxury-botanical-perfume-studio",
+  "title": "Luxury Botanical Perfume Bottle Commercial Studio Photography",
+  "title_zh": "高奢植物调香水商业棚拍静物摄影（焦散光影）",
+  "summary": "Produces medium-format commercial perfume photography on raw travertine stone with authentic thick-glass caustics, walnut cap texture, and crisp cotton-paper label typography.",
+  "summary_zh": "哈苏中画幅商业棚拍高奢植物调香水大片：厚底玻璃焦散光影、胡桃木瓶盖与天然洞石底座相互映衬，棉纸标签文字锐利无畸变。",
+  "category": "product-photography",
+  "model": "nano-banana-3",
+  "api_model_id": "gemini-nano-banana-3",
+  "aspect_ratio": "3:4",
+  "output_format": "webp",
+  "transparent": false,
+  "need_reference_images": false,
+  "difficulty": "intermediate",
+  "capabilities": [
+    "commercial-photography",
+    "glass-caustics",
+    "hex-color-control",
+    "label-typography"
+  ],
+  "tags": [
+    "product-photography",
+    "perfume-bottle",
+    "luxury-branding",
+    "glass-caustics",
+    "studio-lighting",
+    "nano-banana-3"
+  ],
+  "tags_zh": [
+    "产品摄影",
+    "香水海报",
+    "商业静物",
+    "玻璃焦散",
+    "棚拍布光"
+  ],
+  "variables": [
+    {
+      "name": "BRAND_NAME",
+      "default_value": "SOLSTICE",
+      "description": "Primary serif brand title printed on the cotton-paper label.",
+      "description_zh": "棉纸瓶标上的核心品牌名称。"
+    },
+    {
+      "name": "FRAGRANCE_NOTES",
+      "default_value": "NO. 04 · CEDAR & BERGAMOT",
+      "description": "Secondary sans-serif note descriptor below the brand name.",
+      "description_zh": "品牌名下方的香调与编号副标题。"
+    },
+    {
+      "name": "LIQUID_HEX",
+      "default_value": "#D97706",
+      "description": "Hex color tint of the translucent perfume liquid.",
+      "description_zh": "瓶内半透明香水液体的精确 Hex 色值。"
+    }
+  ],
+  "prompt": "High-fashion commercial studio product photography of a luxury botanical perfume bottle, 3:4 vertical. A heavy architectural square thick-walled clear glass flacon filled with warm golden-amber fragrance liquid (#D97706), topped with a brushed matte walnut wood cylindrical cap. Center front of the bottle features a textured ivory cotton-paper label with razor-sharp serif typography reading \"SOLSTICE\", smaller sans-serif \"NO. 04 · CEDAR & BERGAMOT\", and bottom line \"EAU DE PARFUM 100ML\". The bottle rests on a raw honed travertine stone plinth angled subtly toward camera, surrounded by a fresh sliced green bergamot, a small cedar twig, and delicate sunlit glass caustics dancing across warm sand-beige plaster backdrop (#F3ECE1). Shot on Hasselblad medium format 80mm f/4, dramatic late-afternoon golden sunlight from the right with soft fill, authentic glass thickness, liquid meniscus, and natural shadows, zero plastic sheen.",
+  "prompt_template": "High-fashion commercial studio product photography of a luxury botanical perfume bottle, 3:4 vertical. A heavy architectural square thick-walled clear glass flacon filled with warm golden-amber fragrance liquid ({{LIQUID_HEX}}), topped with a brushed matte walnut wood cylindrical cap. Center front of the bottle features a textured ivory cotton-paper label with razor-sharp serif typography reading \"{{BRAND_NAME}}\", smaller sans-serif \"{{FRAGRANCE_NOTES}}\", and bottom line \"EAU DE PARFUM 100ML\". The bottle rests on a raw honed travertine stone plinth angled subtly toward camera, surrounded by a fresh sliced green bergamot, a small cedar twig, and delicate sunlit glass caustics dancing across warm sand-beige plaster backdrop (#F3ECE1). Shot on Hasselblad medium format 80mm f/4, dramatic late-afternoon golden sunlight from the right with soft fill, authentic glass thickness, liquid meniscus, and natural shadows, zero plastic sheen.",
+  "prompt_zh": "高奢植物调香水瓶商业棚拍广告摄影，3:4 竖版。厚壁建筑感方形透明玻璃香水瓶，内盛温润金琥珀色香水液体（#D97706），搭配拉丝哑光胡桃木圆柱瓶盖。瓶身正面贴着细腻肌理象牙白棉纸标签，以锐利衬线体印有 \"SOLSTICE\"、小号无衬线体 \"NO. 04 · CEDAR & BERGAMOT\" 以及底部 \"EAU DE PARFUM 100ML\"。香水瓶微倾置于天然哑光洞石底座上，旁配切开的新鲜绿佛手柑与一小枝雪松枝，午后斜射暖阳穿过厚玻璃瓶身在米沙色灰泥墙面（#F3ECE1）投下精致折射焦散光斑。哈苏中画幅 80mm f/4 镜头拍摄，玻璃壁厚、液面张力与自然投影极度真实。",
+  "notes": "Calling out 'thick-walled clear glass', 'liquid meniscus', and 'sunlit glass caustics' removes synthetic CGI sheen and gives authentic optical refraction.",
+  "notes_zh": "明确写出“厚壁透明玻璃”、“液面弯月面张力”与“日光玻璃焦散”三个光学关键词，可彻底消除塑料渲染感，棉纸标签全部四行英文一次准确。",
+  "showcase": {
+    "path": "assets/showcase/luxury-botanical-perfume-studio.webp",
+    "alt": "3:4 studio photograph of SOLSTICE luxury perfume bottle on travertine stone with walnut cap, bergamot slice, and golden glass caustics",
+    "alt_zh": "Nano Banana 3 实测生成的 SOLSTICE 高奢植物调香水商业棚拍效果图",
+    "original_resolution": "1752x2336",
+    "optimized_resolution": "1200x1600",
+    "file_size_kb": 108.2,
+    "format": "webp",
+    "has_alpha": false
+  },
+  "verified_at": "2026-12-09",
+  "verified_on": "Google Gemini Web (Nano Banana 3)",
+  "author": {
+    "name": "magiccodelab",
+    "url": "https://github.com/magiccodelab"
+  }
+}

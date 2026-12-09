@@ -1,0 +1,57 @@
+name: Submit a Nano Banana 3 Prompt
+description: Propose a verified prompt and showcase image for awesome-nano-banana-3-prompts
+title: "[Prompt]: "
+labels: ["prompt-submission"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Prompt Title (English & Chinese)
+      placeholder: "e.g. 3D Frosted Glass SaaS Icons / 磨砂玻璃 3D 图标组"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - transparent-assets
+        - infographics
+        - 3d-isometric
+        - product-photography
+        - ui-design
+        - typography-editorial
+    validations:
+      required: true
+  - type: dropdown
+    id: aspect_ratio
+    attributes:
+      label: Aspect Ratio
+      options:
+        - "1:1"
+        - "3:4"
+        - "4:3"
+        - "16:9"
+        - "9:16"
+    validations:
+      required: true
+  - type: checkboxes
+    id: flags
+    attributes:
+      label: Properties
+      options:
+        - label: Requires true alpha transparent background (PNG srgba)
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Exact Verified Prompt
+      placeholder: Paste the exact prompt used to generate your showcase image...
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Tips & Observation Notes
+      placeholder: Mention lighting, typography accuracy, or variable customization tips.
+    validations:
+      required: false

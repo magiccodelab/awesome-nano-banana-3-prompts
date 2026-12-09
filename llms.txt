@@ -1,0 +1,146 @@
+# Awesome Nano Banana 3 Prompts
+
+> Curated, verified prompt gallery for Google Nano Banana 3 (gemini-nano-banana-3) with real generated previews, parameterized templates, and machine-readable JSON/llms.txt feeds.
+
+- Model: Google Nano Banana 3 (gemini-nano-banana-3), released 2026-12-08
+- Repository: https://github.com/magiccodelab/awesome-nano-banana-3-prompts
+- JSON Catalog: https://raw.githubusercontent.com/magiccodelab/awesome-nano-banana-3-prompts/main/data/prompts.json
+- JSON Schema: https://raw.githubusercontent.com/magiccodelab/awesome-nano-banana-3-prompts/main/schema/prompt.schema.json
+- Chinese README: https://raw.githubusercontent.com/magiccodelab/awesome-nano-banana-3-prompts/main/README_zh.md
+
+## Capabilities
+- Native true-alpha transparent PNG output (srgba)
+- Object-level local editing & multi-turn consistency
+- High-density multilingual & CJK text rendering
+- Multi-layer image extraction (3–6 layers) & editable SVG layering via Google Flow / API
+- 14 aspect ratios and up to 4K/8K upscaling on paid tiers
+
+## Categories
+- transparent-assets: Transparent PNG & Assets (透明底素材与贴纸图标) — True alpha-channel transparent PNG stickers, glassmorphism UI icons, and compositing-ready cutouts generated natively without checkerboard artifacts.
+- infographics: Infographics & Technical Blueprints (信息图表与工程拆解) — High-density Bento grids, exploded-view engineering diagrams, and callout-labeled visual explainers with crisp typography.
+- 3d-isometric: 3D Isometric & Dioramas (3D 等距微缩场景) — 45-degree isometric architectural cutaways and miniature tactile dioramas with rich interior storytelling.
+- product-photography: Product Photography & Packaging (商业产品摄影与创意包装) — Medium-format commercial still life, authentic glass caustics, and clever packaging concepts combining photography with printed line art.
+- ui-design: UI Mockups & Design Systems (界面样机与设计系统) — Dark-mode SaaS dashboards, observability consoles, and high-legibility product UI showcase frames.
+- typography-editorial: Typography & Editorial Posters (字体排版与杂志海报) — Swiss modernist magazine covers and bilingual CJK + English exhibition posters with razor-sharp ink hierarchy.
+
+## Verified Prompts (10)
+
+### 001. 3x3 Die-Cut 3D Clay Developer Mascot Sticker Sheet (True Alpha PNG) (3x3 程序员柴犬 3D 黏土模切贴纸套组（真透明 PNG）)
+- Slug: transparent-3d-clay-sticker-sheet
+- Category: transparent-assets (Transparent PNG & Assets)
+- Aspect Ratio: 3:4
+- Output: png (transparent: true)
+- Showcase URL: https://raw.githubusercontent.com/magiccodelab/awesome-nano-banana-3-prompts/main/assets/showcase/transparent-3d-clay-sticker-sheet.png
+- Native Resolution: 1752x2336
+- Tags: transparent-png, sticker-sheet, 3d-clay, developer-mascot, character-consistency, nano-banana-3
+- Variables: MASCOT_CHARACTER (default: round-headed Shiba Inu wearing oversized tortoiseshell glasses and a sage-green hoodie); CAPTIONS_LIST (default: "SHIP IT", "LGTM", "COFFEE", "BUG?!", "DEPLOY", "ON CALL", "MERGED", "BRB", "FIXED"); MATERIAL_STYLE (default: Pixar-inspired tactile clay shader, soft studio rim lighting)
+- Prompt: A 3x3 grid die-cut sticker sheet of nine adorable 3D matte clay developer mascot stickers featuring the same round-headed Shiba Inu wearing oversized tortoiseshell glasses and a sage-green hoodie, isolated on a completely transparent background with true alpha transparency, no solid backdrop, no checkerboard pattern, no white rectangle background. Each sticker has a crisp thick white die-cut outline and a neat bold rounded English caption below: "SHIP IT", "LGTM", "COFFEE", "BUG?!", "DEPLOY", "ON CALL", "MERGED", "BRB", "FIXED". Pixar-inspired tactile clay shader, soft studio rim lighting, clean isolated alpha edges, consistent character proportions across all 9 stickers, ultra sharp typography.
+- Prompt Template: A 3x3 grid die-cut sticker sheet of nine adorable 3D matte clay developer mascot stickers featuring the same {{MASCOT_CHARACTER}}, isolated on a completely transparent background with true alpha transparency, no solid backdrop, no checkerboard pattern, no white rectangle background. Each sticker has a crisp thick white die-cut outline and a neat bold rounded English caption below: {{CAPTIONS_LIST}}. {{MATERIAL_STYLE}}, clean isolated alpha edges, consistent character proportions across all 9 stickers, ultra sharp typography.
+
+### 002. 2x2 Spatial Frosted Glass 3D SaaS UI Icons (True Alpha PNG) (2x2 空间磨砂玻璃 3D SaaS 图标套件（真透明 PNG）)
+- Slug: transparent-frosted-glass-3d-icons
+- Category: transparent-assets (Transparent PNG & Assets)
+- Aspect Ratio: 1:1
+- Output: png (transparent: true)
+- Showcase URL: https://raw.githubusercontent.com/magiccodelab/awesome-nano-banana-3-prompts/main/assets/showcase/transparent-frosted-glass-3d-icons.png
+- Native Resolution: 2048x2048
+- Tags: transparent-png, glassmorphism, 3d-icons, saas-ui, spatial-design, nano-banana-3
+- Variables: ICON_TOP_LEFT (default: translucent cobalt blue cloud sync icon with glowing cyan core); ICON_TOP_RIGHT (default: frosted emerald shield lock icon with silver metallic ring); ICON_BOTTOM_LEFT (default: amber-orange lightning bolt icon inside a rounded glass squircle); ICON_BOTTOM_RIGHT (default: violet four-point sparkle magic star icon with soft luminous core)
+- Prompt: A clean 2x2 grid set of four 3D frosted glass UI app icons floating with even spacing, isolated on a completely transparent background with alpha transparency, no solid background, no checkerboard. Top-left: translucent cobalt blue cloud sync icon with cyan core. Top-right: frosted emerald shield lock icon with silver metallic ring. Bottom-left: amber-orange lightning bolt icon inside a rounded glass squircle. Bottom-right: violet four-point sparkle magic star icon with soft luminous core. Spatial glassmorphism material, smooth specular highlights, clean crisp edges for UI compositing.
+- Prompt Template: A clean 2x2 grid set of four 3D frosted glass UI app icons floating with even spacing, isolated on a completely transparent background with alpha transparency, no solid background, no checkerboard. Top-left: {{ICON_TOP_LEFT}}. Top-right: {{ICON_TOP_RIGHT}}. Bottom-left: {{ICON_BOTTOM_LEFT}}. Bottom-right: {{ICON_BOTTOM_RIGHT}}. Spatial glassmorphism material, smooth specular highlights, clean crisp edges for UI compositing.
+
+### 003. 8-Module Liquid Glass Bento Grid Product Infographic (8 模块 Apple 液态玻璃 Bento 网格科普信息图)
+- Slug: liquid-glass-bento-infographic
+- Category: infographics (Infographics & Technical Blueprints)
+- Aspect Ratio: 16:9
+- Output: webp (transparent: false)
+- Showcase URL: https://raw.githubusercontent.com/magiccodelab/awesome-nano-banana-3-prompts/main/assets/showcase/liquid-glass-bento-infographic.webp
+- Native Resolution: 2720x1530
+- Tags: infographic, bento-grid, liquid-glass, nutrition-card, editorial-design, nano-banana-3
+- Variables: PRODUCT_TITLE (default: AVOCADO); SUBTITLE (default: NUTRITION & SCIENCE); HERO_VISUAL (default: photorealistic fresh halved Hass avocado with glistening water droplets and glossy pit); COLOR_THEME (default: Soft blurred botanical emerald and warm cream abstract macro background)
+- Prompt: Ultra-premium Apple liquid glass Bento grid product infographic about "AVOCADO — Nutrition & Science", 16:9 widescreen layout. Soft blurred botanical emerald and warm cream abstract macro background behind eight floating 88% translucent frosted glass cards with whisper-thin luminous borders and subtle depth shadows. Left hero column (30% width): photorealistic fresh halved Hass avocado with glistening water droplets and glossy pit, topped by clean bold sans-serif title "AVOCADO" and subtitle "NUTRITION & SCIENCE". Right side (70% width) arranged in an asymmetric 7-card Bento grid with crisp dark-forest typography and minimalist emerald icons: Card 2 "KEY METRICS" (160 kcal · 15g Healthy Fat · 7g Fiber · 485mg Potassium), Card 3 "CORE BENEFITS" (Heart Health · Eye Support · Steady Energy · Gut Balance), Card 4 "VITAMIN PROFILE" (Vitamin K 26% · Folate 20% · Vitamin C 17% · Vitamin E 10%), Card 5 "HOW TO ENJOY" (Sourdough Toast · Smoothies · Citrus Salad · Guacamole), Card 6 "RIPENESS GUIDE" (Firm Green 4d · Ready Dark · Soft Mash), Card 7 "QUICK FACTS" (Low Glycemic Index · Naturally Sugar-Free · Keto Friendly), Card 8 "DID YOU KNOW" (Botanically a single-seeded berry native to Mexico). Editorial Apple keynote polish, crisp legible English text, zero clutter.
+- Prompt Template: Ultra-premium Apple liquid glass Bento grid product infographic about "{{PRODUCT_TITLE}} — {{SUBTITLE}}", 16:9 widescreen layout. {{COLOR_THEME}} behind eight floating 88% translucent frosted glass cards with whisper-thin luminous borders and subtle depth shadows. Left hero column (30% width): {{HERO_VISUAL}}, topped by clean bold sans-serif title "{{PRODUCT_TITLE}}" and subtitle "{{SUBTITLE}}". Right side (70% width) arranged in an asymmetric 7-card Bento grid with crisp dark-forest typography and minimalist icons covering Key Metrics, Core Benefits, Nutrient Profile, How to Enjoy, Stage Guide, Quick Facts, and Did You Know. Editorial Apple keynote polish, crisp legible English text, zero clutter.
+
+### 004. Swiss Tourbillon Watch Exploded-View Engineering Blueprint (瑞士陀飞轮机械腕表轴向爆炸工程蓝图)
+- Slug: mechanical-watch-exploded-blueprint
+- Category: infographics (Infographics & Technical Blueprints)
+- Aspect Ratio: 16:9
+- Output: webp (transparent: false)
+- Showcase URL: https://raw.githubusercontent.com/magiccodelab/awesome-nano-banana-3-prompts/main/assets/showcase/mechanical-watch-exploded-blueprint.webp
+- Native Resolution: 2720x1530
+- Tags: exploded-view, technical-blueprint, watchmaking, cad-render, infographic, nano-banana-3
+- Variables: CALIBRE_NAME (default: CALIBRE NB-03); TECHNICAL_SPECS (default: MECHANICAL TOURBILLON · 28,800 VPH · 72H RESERVE); BACKGROUND_HEX (default: #11161D)
+- Prompt: Ultra-detailed luxury horology exploded-view technical infographic poster of a Swiss mechanical tourbillon wristwatch, 16:9 widescreen. Deep matte charcoal blueprint studio background (#11161D) with subtle faint drafting grid lines. Center diagonally aligned photorealistic 3D exploded assembly floating in precise axial order from top-left to bottom-right: domed sapphire crystal, brushed titanium bezel, skeletonized rose-gold dial, blued steel hands, tourbillon escapement cage, brass gear train, ruby jewel bearings, mainspring barrel, automatic rotor, and exhibition sapphire caseback. Fine crisp white leader lines with small copper dots point to clean uppercase sans-serif callout labels: "SAPPHIRE CRYSTAL", "TITANIUM BEZEL", "TOURBILLON CAGE", "RUBY BEARINGS", "MAINSPRING BARREL", "AUTOMATIC ROTOR". Top-left minimal technical header: "CALIBRE NB-03" with subtitle "MECHANICAL TOURBILLON · 28,800 VPH · 72H RESERVE". Precision industrial CAD render meets luxury watch magazine editorial, razor-sharp metallic textures, zero gibberish text.
+- Prompt Template: Ultra-detailed luxury horology exploded-view technical infographic poster of a Swiss mechanical tourbillon wristwatch, 16:9 widescreen. Deep matte charcoal blueprint studio background ({{BACKGROUND_HEX}}) with subtle faint drafting grid lines. Center diagonally aligned photorealistic 3D exploded assembly floating in precise axial order from top-left to bottom-right: domed sapphire crystal, brushed titanium bezel, skeletonized rose-gold dial, blued steel hands, tourbillon escapement cage, brass gear train, ruby jewel bearings, mainspring barrel, automatic rotor, and exhibition sapphire caseback. Fine crisp white leader lines with small copper dots point to clean uppercase sans-serif callout labels: "SAPPHIRE CRYSTAL", "TITANIUM BEZEL", "TOURBILLON CAGE", "RUBY BEARINGS", "MAINSPRING BARREL", "AUTOMATIC ROTOR". Top-left minimal technical header: "{{CALIBRE_NAME}}" with subtitle "{{TECHNICAL_SPECS}}". Precision industrial CAD render meets luxury watch magazine editorial, razor-sharp metallic textures, zero gibberish text.
+
+### 005. 45° Isometric Cutaway Miniature Tokyo Ramen Shop Diorama (45° 等距剖面微缩东京深夜拉面馆景观模型)
+- Slug: isometric-cyber-ramen-diorama
+- Category: 3d-isometric (3D Isometric & Dioramas)
+- Aspect Ratio: 1:1
+- Output: webp (transparent: false)
+- Showcase URL: https://raw.githubusercontent.com/magiccodelab/awesome-nano-banana-3-prompts/main/assets/showcase/isometric-cyber-ramen-diorama.webp
+- Native Resolution: 2048x2048
+- Tags: 3d-isometric, miniature-diorama, ramen-shop, tokyo-alley, cutaway-model, nano-banana-3
+- Variables: SHOP_THEME (default: late-night Tokyo alleyway ramen shop); LANTERN_TEXT (default: 拉麺); BACKGROUND_TONE (default: soft neutral slate-gray studio background)
+- Prompt: A charming ultra-detailed 3D isometric cutaway miniature diorama of a late-night Tokyo alleyway ramen shop on a clean square floating base, 45-degree isometric camera angle against a soft neutral slate-gray studio background. Exterior details: weathered cedar wood facade, glowing warm red paper lantern with crisp kanji "拉麺", navy blue noren fabric curtain, miniature vending machine, rain-dampened cobblestone corner with a tiny red bicycle and potted fern. Cutaway interior reveals a cozy L-shaped warm cypress wooden counter with five tiny stools, steaming copper broth pot behind the counter, miniature bowls of tonkotsu ramen with sliced chashu and soft-boiled egg, neatly stacked ceramic bowls, tiny spice jars, and warm tungsten pendant lamps casting cozy golden reflections. Tactile handcrafted architectural model aesthetic, subtle tilt-shift depth, studio softbox key light plus glowing practical interior lanterns, museum-grade miniature detail.
+- Prompt Template: A charming ultra-detailed 3D isometric cutaway miniature diorama of a {{SHOP_THEME}} on a clean square floating base, 45-degree isometric camera angle against a {{BACKGROUND_TONE}}. Exterior details: weathered cedar wood facade, glowing warm red paper lantern with crisp kanji "{{LANTERN_TEXT}}", navy blue noren fabric curtain, miniature vending machine, rain-dampened cobblestone corner with a tiny red bicycle and potted fern. Cutaway interior reveals a cozy L-shaped warm cypress wooden counter with five tiny stools, steaming copper broth pot behind the counter, miniature bowls of tonkotsu ramen with sliced chashu and soft-boiled egg, neatly stacked ceramic bowls, tiny spice jars, and warm tungsten pendant lamps casting cozy golden reflections. Tactile handcrafted architectural model aesthetic, subtle tilt-shift depth, studio softbox key light plus glowing practical interior lanterns, museum-grade miniature detail.
+
+### 006. Luxury Botanical Perfume Bottle Commercial Studio Photography (高奢植物调香水商业棚拍静物摄影（焦散光影）)
+- Slug: luxury-botanical-perfume-studio
+- Category: product-photography (Product Photography & Packaging)
+- Aspect Ratio: 3:4
+- Output: webp (transparent: false)
+- Showcase URL: https://raw.githubusercontent.com/magiccodelab/awesome-nano-banana-3-prompts/main/assets/showcase/luxury-botanical-perfume-studio.webp
+- Native Resolution: 1752x2336
+- Tags: product-photography, perfume-bottle, luxury-branding, glass-caustics, studio-lighting, nano-banana-3
+- Variables: BRAND_NAME (default: SOLSTICE); FRAGRANCE_NOTES (default: NO. 04 · CEDAR & BERGAMOT); LIQUID_HEX (default: #D97706)
+- Prompt: High-fashion commercial studio product photography of a luxury botanical perfume bottle, 3:4 vertical. A heavy architectural square thick-walled clear glass flacon filled with warm golden-amber fragrance liquid (#D97706), topped with a brushed matte walnut wood cylindrical cap. Center front of the bottle features a textured ivory cotton-paper label with razor-sharp serif typography reading "SOLSTICE", smaller sans-serif "NO. 04 · CEDAR & BERGAMOT", and bottom line "EAU DE PARFUM 100ML". The bottle rests on a raw honed travertine stone plinth angled subtly toward camera, surrounded by a fresh sliced green bergamot, a small cedar twig, and delicate sunlit glass caustics dancing across warm sand-beige plaster backdrop (#F3ECE1). Shot on Hasselblad medium format 80mm f/4, dramatic late-afternoon golden sunlight from the right with soft fill, authentic glass thickness, liquid meniscus, and natural shadows, zero plastic sheen.
+- Prompt Template: High-fashion commercial studio product photography of a luxury botanical perfume bottle, 3:4 vertical. A heavy architectural square thick-walled clear glass flacon filled with warm golden-amber fragrance liquid ({{LIQUID_HEX}}), topped with a brushed matte walnut wood cylindrical cap. Center front of the bottle features a textured ivory cotton-paper label with razor-sharp serif typography reading "{{BRAND_NAME}}", smaller sans-serif "{{FRAGRANCE_NOTES}}", and bottom line "EAU DE PARFUM 100ML". The bottle rests on a raw honed travertine stone plinth angled subtly toward camera, surrounded by a fresh sliced green bergamot, a small cedar twig, and delicate sunlit glass caustics dancing across warm sand-beige plaster backdrop (#F3ECE1). Shot on Hasselblad medium format 80mm f/4, dramatic late-afternoon golden sunlight from the right with soft fill, authentic glass thickness, liquid meniscus, and natural shadows, zero plastic sheen.
+
+### 007. Minimalist Food Packaging Blending Photorealism & Printed Line Art (写实美食摄影与牛皮纸袋线描插画无缝融合创意包装)
+- Slug: minimalist-packaging-lineart-blend
+- Category: product-photography (Product Photography & Packaging)
+- Aspect Ratio: 4:3
+- Output: webp (transparent: false)
+- Showcase URL: https://raw.githubusercontent.com/magiccodelab/awesome-nano-banana-3-prompts/main/assets/showcase/minimalist-packaging-lineart-blend.webp
+- Native Resolution: 2336x1752
+- Tags: packaging-design, minimalist-photography, croissant, line-art, brand-concept, nano-banana-3
+- Variables: FOOD_SUBJECT (default: freshly baked golden-brown flaky butter croissant); BRAND_MARK (default: ATELIER FARINE · PARIS); SURFACE_HEX (default: #F7F5F0)
+- Prompt: Minimalist editorial studio flat-lay photograph on a pure matte off-white surface (#F7F5F0), 4:3 horizontal composition. A freshly baked golden-brown flaky butter croissant emerging halfway out of a sleek unbleached ivory kraft bakery paper sleeve. The exposed half of the croissant outside the paper bag is 100% hyper-realistic food photography with crisp laminated pastry layers and tiny crumbs; the concealed half inside the bag continues seamlessly as a clean minimalist black ink contour line-art illustration printed directly onto the paper sleeve, aligning perfectly edge-to-edge with the real croissant silhouette. Small refined black sans-serif typography printed in the lower-right corner of the paper bag reads "ATELIER FARINE · PARIS". The illustration stays strictly printed on the paper texture with subtle paper grain and soft directional morning window shadow, zero floating ink, witty modern luxury packaging design.
+- Prompt Template: Minimalist editorial studio flat-lay photograph on a pure matte off-white surface ({{SURFACE_HEX}}), 4:3 horizontal composition. A {{FOOD_SUBJECT}} emerging halfway out of a sleek unbleached ivory kraft bakery paper sleeve. The exposed half outside the paper bag is 100% hyper-realistic food photography with authentic texture; the concealed half inside the bag continues seamlessly as a clean minimalist black ink contour line-art illustration printed directly onto the paper sleeve, aligning perfectly edge-to-edge with the real object silhouette. Small refined black sans-serif typography printed in the lower-right corner of the paper bag reads "{{BRAND_MARK}}". The illustration stays strictly printed on the paper texture with subtle paper grain and soft directional morning window shadow, zero floating ink, witty modern luxury packaging design.
+
+### 008. Dark-Mode AI Observability SaaS Dashboard UI Mockup (Linear 级暗黑模式 AI 可观测性 SaaS 数据看板 UI 样机)
+- Slug: saas-analytics-dashboard-ui-mockup
+- Category: ui-design (UI Mockups & Design Systems)
+- Aspect Ratio: 16:9
+- Output: webp (transparent: false)
+- Showcase URL: https://raw.githubusercontent.com/magiccodelab/awesome-nano-banana-3-prompts/main/assets/showcase/saas-analytics-dashboard-ui-mockup.webp
+- Native Resolution: 2720x1530
+- Tags: ui-mockup, saas-dashboard, dark-mode, ai-observability, design-system, nano-banana-3
+- Variables: PRODUCT_NAME (default: PulseTrace); DASHBOARD_TITLE (default: LLM Production Overview); MODEL_ROWS (default: "gemini-nano-banana-3", "gemini-4-neon")
+- Prompt: Ultra-clean modern dark-mode SaaS web application UI design presentation mockup for an AI observability platform named "PulseTrace", 16:9 widescreen. Displayed inside a sleek frameless macOS browser window floating over a subtle radial obsidian-to-indigo gradient background (#090D16 to #111827). Left slim sidebar with clean icons and crisp labels: "Overview", "Traces", "Models", "Costs", "Alerts", "Settings". Top header displays "LLM Production Overview" and a pill badge "Last 24 Hours". Top row shows four refined dark-glass KPI cards with crisp numerals and emerald/amber trend pills: "Total Requests 1.42M (+12.4%)", "Avg Latency 418ms (-8.1%)", "Token Cost $384.20", "Success Rate 99.94%". Main center panel shows a glowing smooth teal-and-violet area chart titled "Request Volume & P95 Latency" with clean axes. Bottom panel displays a neat structured table titled "Recent Model Runs" with columns Model, Latency, Tokens, Status ("gemini-nano-banana-3", "gemini-4-neon", green "200 OK" badges). Linear and Vercel inspired design system, crisp Inter sans-serif typography, 1px hairline borders, pixel-sharp UI legibility.
+- Prompt Template: Ultra-clean modern dark-mode SaaS web application UI design presentation mockup for an AI observability platform named "{{PRODUCT_NAME}}", 16:9 widescreen. Displayed inside a sleek frameless macOS browser window floating over a subtle radial obsidian-to-indigo gradient background (#090D16 to #111827). Left slim sidebar with clean icons and crisp labels: "Overview", "Traces", "Models", "Costs", "Alerts", "Settings". Top header displays "{{DASHBOARD_TITLE}}" and a pill badge "Last 24 Hours". Top row shows four refined dark-glass KPI cards with crisp numerals and emerald/amber trend pills: "Total Requests 1.42M (+12.4%)", "Avg Latency 418ms (-8.1%)", "Token Cost $384.20", "Success Rate 99.94%". Main center panel shows a glowing smooth teal-and-violet area chart titled "Request Volume & P95 Latency" with clean axes. Bottom panel displays a neat structured table titled "Recent Model Runs" with columns Model, Latency, Tokens, Status ({{MODEL_ROWS}}, green "200 OK" badges). Linear and Vercel inspired design system, crisp Inter sans-serif typography, 1px hairline borders, pixel-sharp UI legibility.
+
+### 009. Swiss Modernist Architectural Design Magazine Cover (瑞士现代主义粗野派建筑设计杂志封面排版)
+- Slug: swiss-editorial-magazine-cover
+- Category: typography-editorial (Typography & Editorial Posters)
+- Aspect Ratio: 3:4
+- Output: webp (transparent: false)
+- Showcase URL: https://raw.githubusercontent.com/magiccodelab/awesome-nano-banana-3-prompts/main/assets/showcase/swiss-editorial-magazine-cover.webp
+- Native Resolution: 1752x2336
+- Tags: magazine-cover, swiss-design, architecture, editorial-typography, brutalism, nano-banana-3
+- Variables: MASTHEAD (default: MONOLITH); ISSUE_LINE (default: ISSUE 14 · WINTER 2026); COVER_STORY (default: CONCRETE & LIGHT)
+- Prompt: Award-winning international architectural design magazine cover in Swiss modernist editorial style, 3:4 vertical. Full-bleed dramatic architectural photography of a monumental brutalist raw concrete spiral staircase bathed in sharp geometric afternoon sunlight and deep architectural shadows, with a solitary figure in a long vermilion-red coat ascending mid-frame for scale. Across the top edge, a bold ultra-clean condensed grotesk white masthead reads "MONOLITH" with subtle depth overlap behind the upper concrete arch. Below the masthead on the left in refined Swiss grid alignment: "ISSUE 14 · WINTER 2026". Lower-left structured cover lines in crisp white and warm vermilion (#E11D48) sans-serif: "CONCRETE & LIGHT", "Inside Tokyo's Quiet Megastructures", "Minimalist Studios of Zurich", "Plus: Tactile Material Archive". Lower-right small crisp white barcode block and "USD $18 / EUR €16". Kinfolk meets ArchDaily museum-grade editorial print design, crisp ink legibility, balanced negative space.
+- Prompt Template: Award-winning international architectural design magazine cover in Swiss modernist editorial style, 3:4 vertical. Full-bleed dramatic architectural photography of a monumental brutalist raw concrete spiral staircase bathed in sharp geometric afternoon sunlight and deep architectural shadows, with a solitary figure in a long vermilion-red coat ascending mid-frame for scale. Across the top edge, a bold ultra-clean condensed grotesk white masthead reads "{{MASTHEAD}}" with subtle depth overlap behind the upper concrete arch. Below the masthead on the left in refined Swiss grid alignment: "{{ISSUE_LINE}}". Lower-left structured cover lines in crisp white and warm vermilion (#E11D48) sans-serif: "{{COVER_STORY}}", "Inside Tokyo's Quiet Megastructures", "Minimalist Studios of Zurich", "Plus: Tactile Material Archive". Lower-right small crisp white barcode block and "USD $18 / EUR €16". Kinfolk meets ArchDaily museum-grade editorial print design, crisp ink legibility, balanced negative space.
+
+### 010. Bilingual CJK & English Kyoto Uji Matcha Exhibition Poster (中英双语京都宇治手作抹茶展览美术馆海报)
+- Slug: bilingual-kyoto-matcha-poster
+- Category: typography-editorial (Typography & Editorial Posters)
+- Aspect Ratio: 3:4
+- Output: webp (transparent: false)
+- Showcase URL: https://raw.githubusercontent.com/magiccodelab/awesome-nano-banana-3-prompts/main/assets/showcase/bilingual-kyoto-matcha-poster.webp
+- Native Resolution: 1752x2336
+- Tags: bilingual-poster, cjk-typography, matcha, exhibition-poster, editorial-design, nano-banana-3
+- Variables: ENGLISH_TITLE (default: UJI MATCHA); CJK_VERTICAL_TITLE (default: 宇治抹茶 · 秋季初摘); SEAL_TEXT (default: 茶道)
+- Prompt: Refined contemporary bilingual exhibition poster celebrating Japanese Uji matcha craftsmanship, 3:4 vertical, warm textured Washi handmade paper background (#F5F1E8) with subtle thin olive-green editorial border lines. Center-lower focal photograph: overhead 30-degree studio still life of a handcrafted matte black Raku ceramic chawan tea bowl filled with vibrant velvety jade-green whisked matcha foam, resting beside a natural bamboo chasen whisk and a tiny mound of luminous ceremonial matcha powder on dark slate. Upper editorial typography grid with crisp alignment combining bold dark-forest serif English title "UJI MATCHA" and elegant vertical Chinese/Kanji characters "宇治抹茶 · 秋季初摘" in refined Song/Mincho serif, paired with a small vermilion-red traditional square seal stamp reading "茶道". Bottom clean horizontal footer strip with crisp small typography: "AUTUMN HARVEST 2026  |  KYOTO CRAFT EXHIBITION  |  京都宇治手作茶展". High-craft gallery print aesthetic, razor-sharp English and CJK character strokes, zero artifacts.
+- Prompt Template: Refined contemporary bilingual exhibition poster celebrating Japanese Uji matcha craftsmanship, 3:4 vertical, warm textured Washi handmade paper background (#F5F1E8) with subtle thin olive-green editorial border lines. Center-lower focal photograph: overhead 30-degree studio still life of a handcrafted matte black Raku ceramic chawan tea bowl filled with vibrant velvety jade-green whisked matcha foam, resting beside a natural bamboo chasen whisk and a tiny mound of luminous ceremonial matcha powder on dark slate. Upper editorial typography grid with crisp alignment combining bold dark-forest serif English title "{{ENGLISH_TITLE}}" and elegant vertical Chinese/Kanji characters "{{CJK_VERTICAL_TITLE}}" in refined Song/Mincho serif, paired with a small vermilion-red traditional square seal stamp reading "{{SEAL_TEXT}}". Bottom clean horizontal footer strip with crisp small typography: "AUTUMN HARVEST 2026  |  KYOTO CRAFT EXHIBITION  |  京都宇治手作茶展". High-craft gallery print aesthetic, razor-sharp English and CJK character strokes, zero artifacts.

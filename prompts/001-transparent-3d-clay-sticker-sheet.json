@@ -1,0 +1,78 @@
+{
+  "id": "001",
+  "slug": "transparent-3d-clay-sticker-sheet",
+  "title": "3x3 Die-Cut 3D Clay Developer Mascot Sticker Sheet (True Alpha PNG)",
+  "title_zh": "3x3 程序员柴犬 3D 黏土模切贴纸套组（真透明 PNG）",
+  "summary": "Generates a 3x3 grid of 9 consistent 3D matte clay Shiba Inu developer mascot stickers with die-cut white borders, crisp English captions, and true RGBA alpha transparency.",
+  "summary_zh": "一次直出 9 格形象一致的 3D 哑光黏土柴犬程序员表情贴纸，自带白色模切描边、清晰英文热词标签与原生 RGBA 真透明通道。",
+  "category": "transparent-assets",
+  "model": "nano-banana-3",
+  "api_model_id": "gemini-nano-banana-3",
+  "aspect_ratio": "3:4",
+  "output_format": "png",
+  "transparent": true,
+  "need_reference_images": false,
+  "difficulty": "advanced",
+  "capabilities": [
+    "native-alpha-png",
+    "character-consistency",
+    "multi-panel-grid",
+    "text-rendering"
+  ],
+  "tags": [
+    "transparent-png",
+    "sticker-sheet",
+    "3d-clay",
+    "developer-mascot",
+    "character-consistency",
+    "nano-banana-3"
+  ],
+  "tags_zh": [
+    "透明PNG",
+    "贴纸素材",
+    "3D黏土风",
+    "程序员IP",
+    "角色一致性"
+  ],
+  "variables": [
+    {
+      "name": "MASCOT_CHARACTER",
+      "default_value": "round-headed Shiba Inu wearing oversized tortoiseshell glasses and a sage-green hoodie",
+      "description": "Consistent mascot appearance and outfit across all 9 stickers.",
+      "description_zh": "9 格贴纸中保持一致的吉祥物主体与服饰特征。"
+    },
+    {
+      "name": "CAPTIONS_LIST",
+      "default_value": "\"SHIP IT\", \"LGTM\", \"COFFEE\", \"BUG?!\", \"DEPLOY\", \"ON CALL\", \"MERGED\", \"BRB\", \"FIXED\"",
+      "description": "Nine short captions rendered beneath each die-cut sticker.",
+      "description_zh": "9 个贴纸下方的短文案列表。"
+    },
+    {
+      "name": "MATERIAL_STYLE",
+      "default_value": "Pixar-inspired tactile clay shader, soft studio rim lighting",
+      "description": "3D surface shader and lighting aesthetic.",
+      "description_zh": "3D 表面材质与影棚打光质感。"
+    }
+  ],
+  "prompt": "A 3x3 grid die-cut sticker sheet of nine adorable 3D matte clay developer mascot stickers featuring the same round-headed Shiba Inu wearing oversized tortoiseshell glasses and a sage-green hoodie, isolated on a completely transparent background with true alpha transparency, no solid backdrop, no checkerboard pattern, no white rectangle background. Each sticker has a crisp thick white die-cut outline and a neat bold rounded English caption below: \"SHIP IT\", \"LGTM\", \"COFFEE\", \"BUG?!\", \"DEPLOY\", \"ON CALL\", \"MERGED\", \"BRB\", \"FIXED\". Pixar-inspired tactile clay shader, soft studio rim lighting, clean isolated alpha edges, consistent character proportions across all 9 stickers, ultra sharp typography.",
+  "prompt_template": "A 3x3 grid die-cut sticker sheet of nine adorable 3D matte clay developer mascot stickers featuring the same {{MASCOT_CHARACTER}}, isolated on a completely transparent background with true alpha transparency, no solid backdrop, no checkerboard pattern, no white rectangle background. Each sticker has a crisp thick white die-cut outline and a neat bold rounded English caption below: {{CAPTIONS_LIST}}. {{MATERIAL_STYLE}}, clean isolated alpha edges, consistent character proportions across all 9 stickers, ultra sharp typography.",
+  "prompt_zh": "3x3 网格模切贴纸套图，包含九枚可爱的 3D 哑光黏土风程序员吉祥物贴纸，主角统一为戴着超大玳瑁框眼镜、身穿鼠尾草绿连帽卫衣的圆脸柴犬，整体置于完全透明的真 Alpha 通道背景上，无纯色底色、无假棋盘格、无白色矩形底框。每枚贴纸边缘带有干净利落的加粗白色模切描边，底部配有圆润粗体英文标签：\"SHIP IT\"、\"LGTM\"、\"COFFEE\"、\"BUG?!\"、\"DEPLOY\"、\"ON CALL\"、\"MERGED\"、\"BRB\"、\"FIXED\"。皮克斯级细腻黏土材质与柔和棚拍轮廓光，边缘抠图干净，9 格角色比例高度一致，文字锐利零错字。",
+  "notes": "Verified on Gemini Web with native srgba alpha output (mean alpha ~0.55). Always download the full-resolution asset instead of taking a browser screenshot so the alpha channel stays intact.",
+  "notes_zh": "实测在 Gemini 网页端可直接返回 srgba 真透明通道（透明区约 45%），9 个英文开发热词零错字；注意必须使用页面自带的下载原图功能保存，不能直接网页截屏。",
+  "showcase": {
+    "path": "assets/showcase/transparent-3d-clay-sticker-sheet.png",
+    "alt": "3x3 transparent PNG sticker sheet of 3D matte clay Shiba Inu developer mascot with SHIP IT, LGTM, COFFEE, BUG?!, DEPLOY, ON CALL, MERGED, BRB, FIXED captions",
+    "alt_zh": "Nano Banana 3 实测生成的 3x3 程序员柴犬 3D 黏土贴纸透明 PNG 套组效果图",
+    "original_resolution": "1752x2336",
+    "optimized_resolution": "1050x1400",
+    "file_size_kb": 1884.4,
+    "format": "png",
+    "has_alpha": true
+  },
+  "verified_at": "2026-12-09",
+  "verified_on": "Google Gemini Web (Nano Banana 3)",
+  "author": {
+    "name": "magiccodelab",
+    "url": "https://github.com/magiccodelab"
+  }
+}
