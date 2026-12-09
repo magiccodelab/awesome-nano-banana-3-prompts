@@ -8,6 +8,8 @@
 
 [简体中文](./README.md) · [English](./README_en.md) · [JSON Feed](./data/prompts.json) · [JSON Schema](./schema/prompt.schema.json) · [llms.txt](./llms.txt) · [Contributing](./CONTRIBUTING.md)
 
+🌐 [**Live Web Experience: Nano Banana 3 Interactive Prompt Gallery & Variable Customizer (zisuda.com) →**](https://www.zisuda.com/tools/nano-banana-3-prompts)
+
 </div>
 
 ---
@@ -17,6 +19,12 @@
 Google released **Nano Banana 3** (`gemini-nano-banana-3`) on **2026-12-08**, introducing native RGBA transparent PNG generation, object-level local editing, multi-layer extraction, and high-density multilingual text rendering.
 
 Every prompt in this repository is **hand-tested on real Nano Banana 3**, paired with its **actual generated output**, verified resolution/alpha metadata, customizable `{{VARIABLE}}` placeholders, and clean Chinese/English translations.
+
+## Featured Resources & Ecosystem
+
+- **[Nano Banana 3 Interactive Prompt Gallery & Variable Customizer (zisuda.com)](https://www.zisuda.com/tools/nano-banana-3-prompts)** `Web Gallery` — Browse verified previews online with category, aspect-ratio, and true-alpha PNG filters, checkerboard transparency preview, live `{{VARIABLE}}` customization, and one-click prompt copy.
+
+---
 
 ## Model Snapshot: Google Nano Banana 3 (`gemini-nano-banana-3`)
 

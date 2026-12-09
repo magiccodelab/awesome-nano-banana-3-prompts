@@ -8,6 +8,8 @@
 
 [简体中文](./README.md) · [English](./README_en.md) · [JSON 数据源](./data/prompts.json) · [Schema 规范](./schema/prompt.schema.json) · [llms.txt](./llms.txt) · [参与贡献](./CONTRIBUTING.md)
 
+🌐 [**在线体验：Nano Banana 3 在线实测画廊与变量定制工具（资速达） →**](https://www.zisuda.com/tools/nano-banana-3-prompts)
+
 </div>
 
 ---
@@ -17,6 +19,12 @@
 Google 于 **2026-12-08** 正式发布 **Nano Banana 3**（API 模型 ID：`gemini-nano-banana-3`），将 AI 生图从“抽卡出扁平图”推进到**原生 RGBA 真透明 PNG、对象级局部改图、图层拆解/SVG 与高密度精准排版**阶段。
 
 本仓库拒绝空洞凑数的简单提示词，收录的每一条案例都经过 **Google Gemini 网页端（Nano Banana 3）实机出图验收**，提供可一键复制的英文原版提示词、中文语义对照、`{{VARIABLE}}` 参数化模板与实测高清效果图。
+
+## 精选扩展资源与生态链接
+
+- **[Nano Banana 3 在线实测画廊与变量定制工具（资速达）](https://www.zisuda.com/tools/nano-banana-3-prompts)** `Web Gallery` — 免费在线浏览全部实测成品，支持按分类、画幅与真透明通道筛选、透明棋盘格预览、模板变量实时替换及一键复制中英文提示词。
+
+---
 
 ## Nano Banana 3 模型核心能力速查
 

@@ -3,7 +3,7 @@
 > 瑞士现代主义建筑杂志封面与中英双语高审美展览海报。
 > Swiss modernist magazine covers and bilingual CJK + English exhibition posters with razor-sharp ink hierarchy.
 
-[← 返回简体中文主页](../README.md) · [English](../README_en.md) · [JSON 数据源](../data/prompts.json) · [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts)
+[← 返回简体中文主页](../README.md) · [English](../README_en.md) · [**🌐 在线体验画廊**](https://www.zisuda.com/tools/nano-banana-3-prompts) · [JSON 数据源](../data/prompts.json) · [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts)
 
 本分类当前共收录实测提示词：**2** 条
 

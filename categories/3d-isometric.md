@@ -3,7 +3,7 @@
 > 45 度等距视角建筑剖面与高细节手工微缩景观模型。
 > 45-degree isometric architectural cutaways and miniature tactile dioramas with rich interior storytelling.
 
-[← 返回简体中文主页](../README.md) · [English](../README_en.md) · [JSON 数据源](../data/prompts.json) · [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts)
+[← 返回简体中文主页](../README.md) · [English](../README_en.md) · [**🌐 在线体验画廊**](https://www.zisuda.com/tools/nano-banana-3-prompts) · [JSON 数据源](../data/prompts.json) · [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts)
 
 本分类当前共收录实测提示词：**1** 条
 

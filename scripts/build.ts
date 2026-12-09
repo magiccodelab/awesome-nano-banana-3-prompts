@@ -71,6 +71,14 @@ function repoWebUrl(repo: RepoConfig): string {
   return `https://github.com/${repo.owner}/${repo.repo}`;
 }
 
+function renderTopWebCta(repo: RepoConfig, lang: "en" | "zh"): string {
+  const primary = repo.featuredLinks[0];
+  if (!primary) return "";
+  return lang === "zh"
+    ? `🌐 [**在线体验：${primary.label_zh} →**](${primary.url})`
+    : `🌐 [**Live Web Experience: ${primary.label} →**](${primary.url})`;
+}
+
 function renderFeaturedLinks(repo: RepoConfig, lang: "en" | "zh"): string {
   if (repo.featuredLinks.length === 0) return "";
   const heading = lang === "zh" ? "## 精选扩展资源与生态链接" : "## Featured Resources & Ecosystem";
@@ -80,7 +88,7 @@ function renderFeaturedLinks(repo: RepoConfig, lang: "en" | "zh"): string {
     const badge = item.badge ? ` \`${item.badge}\`` : "";
     return `- **[${label}](${item.url})**${badge}${desc ? ` — ${desc}` : ""}`;
   });
-  return `${heading}\n\n${rows.join("\n")}\n\n---\n\n`;
+  return `${heading}\n\n${rows.join("\n")}\n\n---`;
 }
 
 function renderPromptCard(
@@ -224,6 +232,7 @@ function renderEnglishReadme(dataset: Dataset): string {
       `![License](https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square)`,
     "",
     `[简体中文](./README.md) · [English](./README_en.md) · [JSON Feed](./data/prompts.json) · [JSON Schema](./schema/prompt.schema.json) · [llms.txt](./llms.txt) · [Contributing](./CONTRIBUTING.md)`,
+    ...(repo.featuredLinks.length > 0 ? ["", renderTopWebCta(repo, "en")] : []),
     "",
     `</div>`,
     "",
@@ -235,7 +244,7 @@ function renderEnglishReadme(dataset: Dataset): string {
     "",
     `Every prompt in this repository is **hand-tested on real Nano Banana 3**, paired with its **actual generated output**, verified resolution/alpha metadata, customizable \`{{VARIABLE}}\` placeholders, and clean Chinese/English translations.`,
     "",
-    renderFeaturedLinks(repo, "en").trimEnd(),
+    ...(repo.featuredLinks.length > 0 ? [renderFeaturedLinks(repo, "en"), ""] : []),
     `## Model Snapshot: Google Nano Banana 3 (\`${repo.model.apiId}\`)`,
     "",
     `| Dimension | Verified Specification |`,
@@ -357,6 +366,7 @@ function renderChineseReadme(dataset: Dataset): string {
       `![协议](https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square)`,
     "",
     `[简体中文](./README.md) · [English](./README_en.md) · [JSON 数据源](./data/prompts.json) · [Schema 规范](./schema/prompt.schema.json) · [llms.txt](./llms.txt) · [参与贡献](./CONTRIBUTING.md)`,
+    ...(repo.featuredLinks.length > 0 ? ["", renderTopWebCta(repo, "zh")] : []),
     "",
     `</div>`,
     "",
@@ -368,7 +378,7 @@ function renderChineseReadme(dataset: Dataset): string {
     "",
     `本仓库拒绝空洞凑数的简单提示词，收录的每一条案例都经过 **Google Gemini 网页端（Nano Banana 3）实机出图验收**，提供可一键复制的英文原版提示词、中文语义对照、\`{{VARIABLE}}\` 参数化模板与实测高清效果图。`,
     "",
-    renderFeaturedLinks(repo, "zh").trimEnd(),
+    ...(repo.featuredLinks.length > 0 ? [renderFeaturedLinks(repo, "zh"), ""] : []),
     `## Nano Banana 3 模型核心能力速查`,
     "",
     `| 维度 | 实测与官方规格 |`,
@@ -444,6 +454,14 @@ function renderChineseReadme(dataset: Dataset): string {
 function renderCategoryPage(category: CategoryConfig, prompts: PromptEntry[], repo: RepoConfig): string {
   const items = prompts.filter((p) => p.category === category.id);
   const cards = items.map((item) => renderPromptCard(item, category, "zh", "../")).join("\n---\n\n");
+  const primaryWeb = repo.featuredLinks[0];
+  const navParts = [
+    `[← 返回简体中文主页](../README.md)`,
+    `[English](../README_en.md)`,
+    ...(primaryWeb ? [`[**🌐 在线体验画廊**](${primaryWeb.url})`] : []),
+    `[JSON 数据源](../data/prompts.json)`,
+    `[${repo.owner}/${repo.repo}](${repoWebUrl(repo)})`,
+  ];
 
   return [
     `# ${category.icon} ${category.name_zh}（${category.name}）`,
@@ -451,7 +469,7 @@ function renderCategoryPage(category: CategoryConfig, prompts: PromptEntry[], re
     `> ${category.description_zh}`,
     `> ${category.description}`,
     "",
-    `[← 返回简体中文主页](../README.md) · [English](../README_en.md) · [JSON 数据源](../data/prompts.json) · [${repo.owner}/${repo.repo}](${repoWebUrl(repo)})`,
+    navParts.join(" · "),
     "",
     `本分类当前共收录实测提示词：**${items.length}** 条`,
     "",
@@ -475,6 +493,7 @@ function renderLlmsTxt(dataset: Dataset): string {
     "",
     `- 模型: ${repo.model.name} (${repo.model.apiId})，发布于 ${repo.model.releaseDate}`,
     `- 仓库主页: ${web}`,
+    ...repo.featuredLinks.map((item) => `- 在线体验入口: ${item.url} (${item.label_zh})`),
     `- 简体中文主页: ${raw}/README.md`,
     `- 英文主页: ${raw}/README_en.md`,
     `- 结构化 JSON 数据源: ${raw}/data/prompts.json`,

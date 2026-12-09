@@ -5,6 +5,7 @@
 
 - 模型: Google Nano Banana 3 (gemini-nano-banana-3)，发布于 2026-12-08
 - 仓库主页: https://github.com/magiccodelab/awesome-nano-banana-3-prompts
+- 在线体验入口: https://www.zisuda.com/tools/nano-banana-3-prompts (Nano Banana 3 在线实测画廊与变量定制工具（资速达）)
 - 简体中文主页: https://raw.githubusercontent.com/magiccodelab/awesome-nano-banana-3-prompts/main/README.md
 - 英文主页: https://raw.githubusercontent.com/magiccodelab/awesome-nano-banana-3-prompts/main/README_en.md
 - 结构化 JSON 数据源: https://raw.githubusercontent.com/magiccodelab/awesome-nano-banana-3-prompts/main/data/prompts.json

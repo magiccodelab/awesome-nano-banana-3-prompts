@@ -47,5 +47,14 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
     }
   ],
-  "featuredLinks": []
+  "featuredLinks": [
+    {
+      "label": "Nano Banana 3 Interactive Prompt Gallery & Variable Customizer (zisuda.com)",
+      "label_zh": "Nano Banana 3 在线实测画廊与变量定制工具（资速达）",
+      "url": "https://www.zisuda.com/tools/nano-banana-3-prompts",
+      "description": "Browse verified previews online with category, aspect-ratio, and true-alpha PNG filters, checkerboard transparency preview, live `{{VARIABLE}}` customization, and one-click prompt copy.",
+      "description_zh": "免费在线浏览全部实测成品，支持按分类、画幅与真透明通道筛选、透明棋盘格预览、模板变量实时替换及一键复制中英文提示词。",
+      "badge": "Web Gallery"
+    }
+  ]
 }

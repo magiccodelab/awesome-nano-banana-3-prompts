@@ -3,7 +3,7 @@
 > 现代暗色 SaaS 数据看板、可观测性控制台与高可读性产品界面演示样机。
 > Dark-mode SaaS dashboards, observability consoles, and high-legibility product UI showcase frames.
 
-[← 返回简体中文主页](../README.md) · [English](../README_en.md) · [JSON 数据源](../data/prompts.json) · [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts)
+[← 返回简体中文主页](../README.md) · [English](../README_en.md) · [**🌐 在线体验画廊**](https://www.zisuda.com/tools/nano-banana-3-prompts) · [JSON 数据源](../data/prompts.json) · [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts)
 
 本分类当前共收录实测提示词：**1** 条
 

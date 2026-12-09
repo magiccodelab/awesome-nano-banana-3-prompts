@@ -59,26 +59,53 @@ describe("Deterministic artifact rendering", () => {
     const parsedFeed = JSON.parse(jsonFeed.content);
     expect(parsedFeed.stats.total_prompts).toBe(10);
     expect(parsedFeed.stats.transparent_prompts).toBe(2);
-    expect(readme.content).not.toContain("## 精选扩展资源与生态链接");
+
+    const primaryUrl = dataset.repo.featuredLinks[0]?.url;
+    expect(primaryUrl).toBeDefined();
+    expect(readme.content).toContain("## 精选扩展资源与生态链接");
+    expect(readme.content).toContain(primaryUrl!);
+    expect(readmeEn.content).toContain("## Featured Resources & Ecosystem");
+    expect(readmeEn.content).toContain(primaryUrl!);
+    expect(llms.content).toContain(primaryUrl!);
   });
 
-  test("renders featuredLinks section when configured", () => {
+  test("omits featuredLinks section when featuredLinks is empty", () => {
     const dataset = loadDataset(ROOT_DIR);
     const cloned = structuredClone(dataset);
-    cloned.repo.featuredLinks.push({
-      label: "Prompt Hub Web",
-      label_zh: "在线提示词库",
-      url: "https://example.com/hub",
-      description: "Interactive prompt explorer",
-      description_zh: "交互式提示词检索工具",
-      badge: "Live",
-    });
+    cloned.repo.featuredLinks = [];
 
     const rendered = renderArtifacts(cloned);
     const readme = rendered.find((a) => a.relativePath === "README.md")!;
     const readmeEn = rendered.find((a) => a.relativePath === "README_en.md")!;
+    expect(readme.content).not.toContain("## 精选扩展资源与生态链接");
+    expect(readmeEn.content).not.toContain("## Featured Resources & Ecosystem");
+  });
+
+  test("renders featuredLinks section and top web entry when configured", () => {
+    const dataset = loadDataset(ROOT_DIR);
+    const cloned = structuredClone(dataset);
+    cloned.repo.featuredLinks = [
+      {
+        label: "Prompt Hub Web",
+        label_zh: "在线提示词库",
+        url: "https://example.com/hub",
+        description: "Interactive prompt explorer",
+        description_zh: "交互式提示词检索工具",
+        badge: "Live",
+      },
+    ];
+
+    const rendered = renderArtifacts(cloned);
+    const readme = rendered.find((a) => a.relativePath === "README.md")!;
+    const readmeEn = rendered.find((a) => a.relativePath === "README_en.md")!;
+    const catPage = rendered.find((a) => a.relativePath === "categories/transparent-assets.md")!;
+    const llms = rendered.find((a) => a.relativePath === "llms.txt")!;
     expect(readme.content).toContain("## 精选扩展资源与生态链接");
     expect(readme.content).toContain("https://example.com/hub");
+    expect(readme.content).toContain("在线体验：在线提示词库");
     expect(readmeEn.content).toContain("## Featured Resources & Ecosystem");
+    expect(readmeEn.content).toContain("Live Web Experience: Prompt Hub Web");
+    expect(catPage.content).toContain("https://example.com/hub");
+    expect(llms.content).toContain("https://example.com/hub");
   });
 });
