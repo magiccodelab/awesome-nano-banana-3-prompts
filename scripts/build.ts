@@ -223,7 +223,7 @@ function renderEnglishReadme(dataset: Dataset): string {
       `![Alpha PNG](https://img.shields.io/badge/Native_Alpha_PNG-${transparentCount}-8B5CF6?style=flat-square) ` +
       `![License](https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square)`,
     "",
-    `[English](./README.md) · [简体中文](./README_zh.md) · [JSON Feed](./data/prompts.json) · [JSON Schema](./schema/prompt.schema.json) · [llms.txt](./llms.txt) · [Contributing](./CONTRIBUTING.md)`,
+    `[简体中文](./README.md) · [English](./README_en.md) · [JSON Feed](./data/prompts.json) · [JSON Schema](./schema/prompt.schema.json) · [llms.txt](./llms.txt) · [Contributing](./CONTRIBUTING.md)`,
     "",
     `</div>`,
     "",
@@ -356,7 +356,7 @@ function renderChineseReadme(dataset: Dataset): string {
       `![真透明](https://img.shields.io/badge/Native_Alpha_PNG-${transparentCount}-8B5CF6?style=flat-square) ` +
       `![协议](https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square)`,
     "",
-    `[English](./README.md) · [简体中文](./README_zh.md) · [JSON 数据源](./data/prompts.json) · [Schema 规范](./schema/prompt.schema.json) · [llms.txt](./llms.txt) · [参与贡献](./CONTRIBUTING.md)`,
+    `[简体中文](./README.md) · [English](./README_en.md) · [JSON 数据源](./data/prompts.json) · [Schema 规范](./schema/prompt.schema.json) · [llms.txt](./llms.txt) · [参与贡献](./CONTRIBUTING.md)`,
     "",
     `</div>`,
     "",
@@ -426,6 +426,12 @@ function renderChineseReadme(dataset: Dataset): string {
     `**Q：如何快速把提示词换成我自己的品牌或主题？**`,
     `每条提示词卡片下方折叠栏内都附带了 \`prompt_template\` 与 \`variables\` 参数说明表，替换 \`{{VARIABLE}}\` 占位符即可直接套用。`,
     "",
+    `**Q：如何验证下载的透明 PNG 确实带真 Alpha 通道？**`,
+    `可用 ImageMagick 执行 \`identify -format "%[channels] %wx%h %[fx:mean.a]\\n" assets/showcase/transparent-3d-clay-sticker-sheet.png\`，真透明图片会输出 \`srgba\` 且透明均值小于 \`1.0\`。`,
+    "",
+    `**Q：如何向本仓库投稿更多 Nano Banana 3 提示词？**`,
+    `欢迎通过 [Issue 投稿表单](${repoWebUrl(repo)}/issues/new?template=submit-prompt.yml) 或按 [CONTRIBUTING.md](./CONTRIBUTING.md) 提交 PR，附上 JSON 配置与实测效果图即可。`,
+    "",
     `## 开源协议与贡献`,
     "",
     `本项目基于 [MIT License](./LICENSE) 开源，欢迎通过 [Issue 表单](${repoWebUrl(repo)}/issues/new?template=submit-prompt.yml) 或 [CONTRIBUTING.md](./CONTRIBUTING.md) 提交更多实测作品。`,
@@ -437,17 +443,17 @@ function renderChineseReadme(dataset: Dataset): string {
 
 function renderCategoryPage(category: CategoryConfig, prompts: PromptEntry[], repo: RepoConfig): string {
   const items = prompts.filter((p) => p.category === category.id);
-  const cards = items.map((item) => renderPromptCard(item, category, "en", "../")).join("\n---\n\n");
+  const cards = items.map((item) => renderPromptCard(item, category, "zh", "../")).join("\n---\n\n");
 
   return [
-    `# ${category.icon} ${category.name} (${category.name_zh})`,
+    `# ${category.icon} ${category.name_zh}（${category.name}）`,
     "",
-    `> ${category.description}`,
     `> ${category.description_zh}`,
+    `> ${category.description}`,
     "",
-    `[← Back to Main Gallery](../README.md) · [简体中文主页](../README_zh.md) · [JSON Feed](../data/prompts.json) · [${repo.owner}/${repo.repo}](${repoWebUrl(repo)})`,
+    `[← 返回简体中文主页](../README.md) · [English](../README_en.md) · [JSON 数据源](../data/prompts.json) · [${repo.owner}/${repo.repo}](${repoWebUrl(repo)})`,
     "",
-    `Total verified prompts in this category: **${items.length}**`,
+    `本分类当前共收录实测提示词：**${items.length}** 条`,
     "",
     `---`,
     "",
@@ -462,39 +468,42 @@ function renderLlmsTxt(dataset: Dataset): string {
   const catMap = new Map(categories.map((c) => [c.id, c]));
 
   const lines: string[] = [
-    `# ${repo.title}`,
+    `# ${repo.title_zh} (${repo.title})`,
     "",
+    `> ${repo.tagline_zh}`,
     `> ${repo.tagline}`,
     "",
-    `- Model: ${repo.model.name} (${repo.model.apiId}), released ${repo.model.releaseDate}`,
-    `- Repository: ${web}`,
-    `- JSON Catalog: ${raw}/data/prompts.json`,
+    `- 模型: ${repo.model.name} (${repo.model.apiId})，发布于 ${repo.model.releaseDate}`,
+    `- 仓库主页: ${web}`,
+    `- 简体中文主页: ${raw}/README.md`,
+    `- 英文主页: ${raw}/README_en.md`,
+    `- 结构化 JSON 数据源: ${raw}/data/prompts.json`,
     `- JSON Schema: ${raw}/schema/prompt.schema.json`,
-    `- Chinese README: ${raw}/README_zh.md`,
     "",
-    `## Capabilities`,
-    ...repo.model.capabilities.map((c) => `- ${c}`),
+    `## 核心能力`,
+    ...repo.model.capabilities_zh.map((c) => `- ${c}`),
     "",
-    `## Categories`,
-    ...categories.map((c) => `- ${c.id}: ${c.name} (${c.name_zh}) — ${c.description}`),
+    `## 分类目录`,
+    ...categories.map((c) => `- ${c.id}: ${c.name_zh} (${c.name}) — ${c.description_zh}`),
     "",
-    `## Verified Prompts (${prompts.length})`,
+    `## 已实测提示词清单（共 ${prompts.length} 条）`,
     "",
   ];
 
   for (const p of prompts) {
     const cat = catMap.get(p.category)!;
-    lines.push(`### ${p.id}. ${p.title} (${p.title_zh})`);
+    lines.push(`### ${p.id}. ${p.title_zh} (${p.title})`);
     lines.push(`- Slug: ${p.slug}`);
-    lines.push(`- Category: ${cat.id} (${cat.name})`);
-    lines.push(`- Aspect Ratio: ${p.aspect_ratio}`);
-    lines.push(`- Output: ${p.output_format} (transparent: ${p.transparent})`);
-    lines.push(`- Showcase URL: ${raw}/${p.showcase.path}`);
-    lines.push(`- Native Resolution: ${p.showcase.original_resolution}`);
-    lines.push(`- Tags: ${p.tags.join(", ")}`);
-    lines.push(`- Variables: ${p.variables.map((v) => `${v.name} (default: ${v.default_value})`).join("; ")}`);
-    lines.push(`- Prompt: ${p.prompt}`);
-    lines.push(`- Prompt Template: ${p.prompt_template}`);
+    lines.push(`- 分类: ${cat.id} (${cat.name_zh})`);
+    lines.push(`- 画幅: ${p.aspect_ratio}`);
+    lines.push(`- 输出格式: ${p.output_format} (transparent: ${p.transparent})`);
+    lines.push(`- 实测预览图 URL: ${raw}/${p.showcase.path}`);
+    lines.push(`- 原生分辨率: ${p.showcase.original_resolution}`);
+    lines.push(`- 标签: ${p.tags_zh.join(", ")} / ${p.tags.join(", ")}`);
+    lines.push(`- 可定制变量: ${p.variables.map((v) => `${v.name} (默认: ${v.default_value})`).join("; ")}`);
+    lines.push(`- 中文提示词参考: ${p.prompt_zh}`);
+    lines.push(`- 英文实测原版 Prompt: ${p.prompt}`);
+    lines.push(`- 参数化模板: ${p.prompt_template}`);
     lines.push("");
   }
 
@@ -552,8 +561,8 @@ function renderPromptsJson(dataset: Dataset): { pretty: string; minified: string
 export function renderArtifacts(dataset: Dataset): RenderedArtifact[] {
   const { pretty, minified } = renderPromptsJson(dataset);
   const artifacts: RenderedArtifact[] = [
-    { relativePath: "README.md", content: renderEnglishReadme(dataset) },
-    { relativePath: "README_zh.md", content: renderChineseReadme(dataset) },
+    { relativePath: "README.md", content: renderChineseReadme(dataset) },
+    { relativePath: "README_en.md", content: renderEnglishReadme(dataset) },
     { relativePath: "llms.txt", content: renderLlmsTxt(dataset) },
     { relativePath: "data/prompts.json", content: pretty },
     { relativePath: "data/prompts.min.json", content: minified },

@@ -1,54 +1,54 @@
-# 🖥️ UI Mockups & Design Systems (界面样机与设计系统)
+# 🖥️ 界面样机与设计系统（UI Mockups & Design Systems）
 
-> Dark-mode SaaS dashboards, observability consoles, and high-legibility product UI showcase frames.
 > 现代暗色 SaaS 数据看板、可观测性控制台与高可读性产品界面演示样机。
+> Dark-mode SaaS dashboards, observability consoles, and high-legibility product UI showcase frames.
 
-[← Back to Main Gallery](../README.md) · [简体中文主页](../README_zh.md) · [JSON Feed](../data/prompts.json) · [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts)
+[← 返回简体中文主页](../README.md) · [English](../README_en.md) · [JSON 数据源](../data/prompts.json) · [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts)
 
-Total verified prompts in this category: **1**
+本分类当前共收录实测提示词：**1** 条
 
 ---
 
 <a id="prompt-008-saas-analytics-dashboard-ui-mockup"></a>
-### 008. Dark-Mode AI Observability SaaS Dashboard UI Mockup
+### 008. Linear 级暗黑模式 AI 可观测性 SaaS 数据看板 UI 样机
 
-Generates a crisp 16:9 Linear/Vercel-inspired dark-mode SaaS dashboard UI mockup inside a frameless macOS browser with legible KPI cards, area chart, and model latency table.
+16:9 无边框 macOS 浏览器暗色 SaaS 控制台 UI 演示样机，包含左侧导航、4 张玻璃 KPI 卡片、双线面积图与模型耗时明细表，界面文字清晰可用。
 
-**Category**: 🖥️ UI Mockups & Design Systems · **Ratio**: `16:9` · **Output**: 🖼️ WEBP · **Native**: `2720x1530` (Preview `1600x900` · `38.8 KB`) · **Tags**: `ui-mockup` `saas-dashboard` `dark-mode` `ai-observability` `design-system` `nano-banana-3`
+**分类**：🖥️ 界面样机与设计系统 · **画幅**：`16:9` · **格式**：🖼️ WEBP · **原图尺寸**：`2720x1530`（展示版 `1600x900` · `38.8 KB`） · **标签**：`UI样机` `SaaS看板` `暗黑模式` `界面设计` `数据可视化`
 
 <p align="center">
-  <img src="../assets/showcase/saas-analytics-dashboard-ui-mockup.webp" alt="16:9 dark-mode SaaS analytics dashboard UI mockup for PulseTrace showing LLM Production Overview, KPI cards, latency chart, and gemini-nano-banana-3 table rows" width="720" />
+  <img src="../assets/showcase/saas-analytics-dashboard-ui-mockup.webp" alt="Nano Banana 3 实测生成的 PulseTrace 暗黑模式 AI 可观测性 SaaS 看板 UI 样机" width="720" />
 </p>
 
-**Copy Verified Prompt**
+**直接复制英文原版提示词（已实测出图）**
 
 ```text
 Ultra-clean modern dark-mode SaaS web application UI design presentation mockup for an AI observability platform named "PulseTrace", 16:9 widescreen. Displayed inside a sleek frameless macOS browser window floating over a subtle radial obsidian-to-indigo gradient background (#090D16 to #111827). Left slim sidebar with clean icons and crisp labels: "Overview", "Traces", "Models", "Costs", "Alerts", "Settings". Top header displays "LLM Production Overview" and a pill badge "Last 24 Hours". Top row shows four refined dark-glass KPI cards with crisp numerals and emerald/amber trend pills: "Total Requests 1.42M (+12.4%)", "Avg Latency 418ms (-8.1%)", "Token Cost $384.20", "Success Rate 99.94%". Main center panel shows a glowing smooth teal-and-violet area chart titled "Request Volume & P95 Latency" with clean axes. Bottom panel displays a neat structured table titled "Recent Model Runs" with columns Model, Latency, Tokens, Status ("gemini-nano-banana-3", "gemini-4-neon", green "200 OK" badges). Linear and Vercel inspired design system, crisp Inter sans-serif typography, 1px hairline borders, pixel-sharp UI legibility.
 ```
 
 <details>
-<summary>Expand customizable template, variables, Chinese translation & verification notes</summary>
+<summary>展开可定制参数模板、中文对照提示词与实测调优笔记</summary>
 
-**Customizable Variables**
+**可替换参数表（`variables`）**
 
-| Placeholder | Default Value | Description |
+| 变量占位符 | 默认示例值 | 用途说明 |
 |---|---|---|
-| `{{PRODUCT_NAME}}` | `PulseTrace` | SaaS product brand shown in the sidebar header. |
-| `{{DASHBOARD_TITLE}}` | `LLM Production Overview` | Main top header title inside the dashboard. |
-| `{{MODEL_ROWS}}` | `"gemini-nano-banana-3", "gemini-4-neon"` | Model names listed inside the Recent Model Runs table. |
+| `{{PRODUCT_NAME}}` | `PulseTrace` | 左上角边栏展示的 SaaS 产品名称。 |
+| `{{DASHBOARD_TITLE}}` | `LLM Production Overview` | 看板顶部主标题文字。 |
+| `{{MODEL_ROWS}}` | `"gemini-nano-banana-3", "gemini-4-neon"` | 底部模型调用明细表中的模型名称示例。 |
 
-**Parameterized Template**
+**参数化复用模板**
 
 ```text
 Ultra-clean modern dark-mode SaaS web application UI design presentation mockup for an AI observability platform named "{{PRODUCT_NAME}}", 16:9 widescreen. Displayed inside a sleek frameless macOS browser window floating over a subtle radial obsidian-to-indigo gradient background (#090D16 to #111827). Left slim sidebar with clean icons and crisp labels: "Overview", "Traces", "Models", "Costs", "Alerts", "Settings". Top header displays "{{DASHBOARD_TITLE}}" and a pill badge "Last 24 Hours". Top row shows four refined dark-glass KPI cards with crisp numerals and emerald/amber trend pills: "Total Requests 1.42M (+12.4%)", "Avg Latency 418ms (-8.1%)", "Token Cost $384.20", "Success Rate 99.94%". Main center panel shows a glowing smooth teal-and-violet area chart titled "Request Volume & P95 Latency" with clean axes. Bottom panel displays a neat structured table titled "Recent Model Runs" with columns Model, Latency, Tokens, Status ({{MODEL_ROWS}}, green "200 OK" badges). Linear and Vercel inspired design system, crisp Inter sans-serif typography, 1px hairline borders, pixel-sharp UI legibility.
 ```
 
-**Chinese Prompt Reference**
+**中文语义提示词参考**
 
 ```text
 超洁净现代暗黑模式 AI 可观测性平台 “PulseTrace” SaaS Web 应用界面演示样机，16:9 宽屏。无边框精简 macOS 浏览器窗口悬浮于曜石黑至深靛蓝径向渐变背景（#090D16 至 #111827）之上。左侧窄边栏带简洁线性图标与清晰导航标签："Overview"、"Traces"、"Models"、"Costs"、"Alerts"、"Settings"。顶部栏显示标题 "LLM Production Overview" 与胶囊徽章 "Last 24 Hours"。第一排 4 张暗色玻璃 KPI 卡片清晰展示核心指标与涨跌标签；中部主面板呈现青绿与紫罗兰双色平滑发光面积图 "Request Volume & P95 Latency"；底部结构化表格 "Recent Model Runs" 精确列出 "gemini-nano-banana-3"、"gemini-4-neon" 与绿色 "200 OK" 状态标签。Linear 与 Vercel 级 1px 细边框设计系统，文字像素级锐利可读。
 ```
 
-**Verification Notes**: Specifying '1px hairline borders' and exact column/label strings keeps Nano Banana 3 from inventing placeholder lorem-ipsum text inside dashboard tables.
+**实测要点**: 用“1px 细边框”搭配明确给出的侧栏名称、KPI 数值与表格字段，可避免界面表格出现乱码，实测连 tooltip 与 `gemini-nano-banana-3` 表格行都精准还原。
 
 </details>

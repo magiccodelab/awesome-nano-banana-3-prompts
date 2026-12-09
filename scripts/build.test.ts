@@ -38,28 +38,28 @@ describe("PromptEntrySchema validation", () => {
 });
 
 describe("Deterministic artifact rendering", () => {
-  test("produces deterministic README, Chinese README, llms.txt, JSON feeds, and category pages", () => {
+  test("produces deterministic Simplified Chinese README, English README, llms.txt, JSON feeds, and category pages", () => {
     const dataset = loadDataset(ROOT_DIR);
     const first = renderArtifacts(dataset);
     const second = renderArtifacts(dataset);
     expect(first).toEqual(second);
 
     const readme = first.find((a) => a.relativePath === "README.md")!;
-    const readmeZh = first.find((a) => a.relativePath === "README_zh.md")!;
+    const readmeEn = first.find((a) => a.relativePath === "README_en.md")!;
     const llms = first.find((a) => a.relativePath === "llms.txt")!;
     const jsonFeed = first.find((a) => a.relativePath === "data/prompts.json")!;
 
     for (const p of dataset.prompts) {
       expect(readme.content).toContain(p.showcase.path);
-      expect(readme.content).toContain(p.title);
-      expect(readmeZh.content).toContain(p.title_zh);
+      expect(readme.content).toContain(p.title_zh);
+      expect(readmeEn.content).toContain(p.title);
       expect(llms.content).toContain(p.slug);
     }
 
     const parsedFeed = JSON.parse(jsonFeed.content);
     expect(parsedFeed.stats.total_prompts).toBe(10);
     expect(parsedFeed.stats.transparent_prompts).toBe(2);
-    expect(readme.content).not.toContain("## Featured Resources & Ecosystem");
+    expect(readme.content).not.toContain("## 精选扩展资源与生态链接");
   });
 
   test("renders featuredLinks section when configured", () => {
@@ -76,9 +76,9 @@ describe("Deterministic artifact rendering", () => {
 
     const rendered = renderArtifacts(cloned);
     const readme = rendered.find((a) => a.relativePath === "README.md")!;
-    const readmeZh = rendered.find((a) => a.relativePath === "README_zh.md")!;
-    expect(readme.content).toContain("## Featured Resources & Ecosystem");
+    const readmeEn = rendered.find((a) => a.relativePath === "README_en.md")!;
+    expect(readme.content).toContain("## 精选扩展资源与生态链接");
     expect(readme.content).toContain("https://example.com/hub");
-    expect(readmeZh.content).toContain("## 精选扩展资源与生态链接");
+    expect(readmeEn.content).toContain("## Featured Resources & Ecosystem");
   });
 });
